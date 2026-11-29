@@ -1,23 +1,23 @@
 {
- "generatedAt": "2026-11-28T23:49:20.668Z",
+ "generatedAt": "2026-11-29T03:58:33.871Z",
  "news": [
   {
-   "source": "रातोपाटी",
-   "sourceId": "ratopati",
-   "site": "https://www.ratopati.com",
-   "title": "मन्त्री श्रेष्ठद्वारा म्याग्दी र पर्वतका बाढी प्रभावित क्षेत्रको निरीक्षण",
-   "link": "https://www.ratopati.com/story/608253/minister-shrestha-inspects-flood-affected-areas-of-myagdi-and-parbat",
-   "date": "Sat, 28 Nov 2026 18:50:39 +0000",
-   "ts": 1795891839000
+   "source": "अनलाइनखबर",
+   "sourceId": "onlinekhabar",
+   "site": "https://www.onlinekhabar.com",
+   "title": "हराएको फाइलले खोल्यो पूर्वमुख्यसचिव अर्यालको रहस्य",
+   "link": "https://www.onlinekhabar.com/2026/11/2067099/missing-file-reveals-the-secret-of-former-chief-secretary-aryal",
+   "date": "Sun, 29 Nov 2026 03:16:39 +0000",
+   "ts": 1795922199000
   },
   {
-   "source": "रातोपाटी",
-   "sourceId": "ratopati",
-   "site": "https://www.ratopati.com",
-   "title": "शैक्षिक भ्रमणबाट फर्कने क्रममा नदीमा खसेर १५ वर्षीय बालक बेपत्ता",
-   "link": "https://www.ratopati.com/story/608240/15-year-old-boy-goes-missing-after-falling-into-river-while-returning-from-educational-trip",
-   "date": "Sat, 28 Nov 2026 14:54:10 +0000",
-   "ts": 1795877650000
+   "source": "Khabarhub (English)",
+   "sourceId": "khabarhub",
+   "site": "https://english.khabarhub.com",
+   "title": "Minister Shrestha inspects flood-damaged areas in Myagdi and Parbat",
+   "link": "https://english.khabarhub.com/2026/29/577424/",
+   "date": "Sun, 29 Nov 2026 01:12:16 +0000",
+   "ts": 1795914736000
   },
   {
    "source": "अनलाइनखबर",
@@ -29,20 +29,20 @@
    "ts": 1795874022000
   },
   {
-   "source": "अनलाइनखबर",
-   "sourceId": "onlinekhabar",
-   "site": "https://www.onlinekhabar.com",
-   "title": "नारायणीमा प्रस्तावित सिग्नेचर पुलको ठेक्का तोड्ने पूर्वाधारमन्त्रीको चेतावनी",
-   "link": "https://www.onlinekhabar.com/2026/11/2066877/infrastructure-minister-warns-of-breaking-contract-for-proposed-signature-bridge-in-narayani",
-   "date": "Sat, 28 Nov 2026 09:10:46 +0000",
-   "ts": 1795857046000
+   "source": "The Kathmandu Post",
+   "sourceId": "kathmandupost",
+   "site": "https://kathmandupost.com",
+   "title": "Three months after Bhotekoshi flood, Rasuwa remains cut off by road",
+   "link": "https://kathmandupost.com/national/2026/11/29/three-months-after-bhotekoshi-flood-rasuwa-remains-cut-off-by-road",
+   "date": "",
+   "ts": 0
   },
   {
    "source": "The Kathmandu Post",
    "sourceId": "kathmandupost",
    "site": "https://kathmandupost.com",
-   "title": "Bhotekoshi flood victims may get up to Rs800,000 for new homes",
-   "link": "https://kathmandupost.com/national/2026/11/27/bhotekoshi-flood-victims-may-get-up-to-rs800-000-for-new-homes",
+   "title": "On Langtang Lirung, locating the source of Nepal’s Bhotekoshi disaster",
+   "link": "https://kathmandupost.com/climate-environment/2026/11/29/on-langtang-lirung-locating-the-source-of-nepal-s-bhotekoshi-disaster",
    "date": "",
    "ts": 0
   }
@@ -313,113 +313,13 @@
    "loss": 491122,
    "createdBy": null,
    "updatedBy": null
-  },
-  {
-   "id": 96309,
-   "title": "Landslide at Bharatpur Metropolitan City-14",
-   "wards": [
-    2201
-   ],
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     84.36001,
-     27.61645
-    ]
-   },
-   "createdOn": "2026-11-10T11:01:05.534328+05:45",
-   "modifiedOn": "2026-11-10T11:01:05.534341+05:45",
-   "titleNe": "बाग्मती, चितवन, भरतपुर-१४ मा पहिरो",
-   "description": null,
-   "cause": null,
-   "verified": true,
-   "verificationMessage": null,
-   "approved": true,
-   "polygon": null,
-   "incidentOn": "2026-11-09T00:00:00+05:45",
-   "reportedOn": "2026-11-10T10:52:27+05:45",
-   "streetAddress": "",
-   "detail": null,
-   "needFollowup": false,
-   "region": null,
-   "regionId": null,
-   "dataSourceId": 92344,
-   "dataSource": "drr_api",
-   "source": "nepal_police",
-   "event": null,
-   "hazard": 17,
-   "loss": 490954,
-   "createdBy": null,
-   "updatedBy": null
   }
  ],
  "rivers": [
   {
-   "id": 26647786,
-   "createdOn": "2026-11-29T05:25:09.478356+05:45",
-   "modifiedOn": "2026-11-29T05:25:09.478358+05:45",
-   "title": "Trishuli at Galchi",
-   "basin": "Narayani",
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     85.00305,
-     27.802328
-    ]
-   },
-   "waterLevel": 358.93270874,
-   "image": "http://daq.hydrology.gov.np/images/96917ebb6f5c49a5673ea38a1b4fa8e0",
-   "dangerLevel": null,
-   "warningLevel": 367,
-   "waterLevelOn": "2026-11-29T05:20:00+05:45",
-   "status": "BELOW WARNING LEVEL",
-   "elevation": 378,
-   "steady": "STEADY",
-   "description": "RLS from RTS",
-   "stationSeriesId": 36628,
-   "dataSource": "hydrology.gov.np",
-   "dataSourceId": null,
-   "ward": 3089,
-   "municipality": 30004,
-   "district": 26,
-   "province": 3,
-   "station": 281
-  },
-  {
-   "id": 26647785,
-   "createdOn": "2026-11-29T05:25:09.478316+05:45",
-   "modifiedOn": "2026-11-29T05:25:09.478318+05:45",
-   "title": "Trishuli River at Kali Khola",
-   "basin": "Narayani",
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     84.546,
-     27.833
-    ]
-   },
-   "waterLevel": 2.37599945068,
-   "image": "http://daq.hydrology.gov.np/images/364ef9a4cae0f2a57b48d88b42f579ff",
-   "dangerLevel": 12.1,
-   "warningLevel": 10.8,
-   "waterLevelOn": "2026-11-29T05:20:00+05:45",
-   "status": "BELOW WARNING LEVEL",
-   "elevation": 250,
-   "steady": "STEADY",
-   "description": "MHS",
-   "stationSeriesId": 19583,
-   "dataSource": "hydrology.gov.np",
-   "dataSourceId": null,
-   "ward": 2452,
-   "municipality": 38001,
-   "district": 43,
-   "province": 4,
-   "station": 67
-  },
-  {
-   "id": 26647784,
-   "createdOn": "2026-11-29T05:25:09.478275+05:45",
-   "modifiedOn": "2026-11-29T05:25:09.478277+05:45",
+   "id": 26650611,
+   "createdOn": "2026-11-29T09:35:09.105814+05:45",
+   "modifiedOn": "2026-11-29T09:35:09.105817+05:45",
    "title": "Trishuli Khola at Dhunche",
    "basin": "Narayani",
    "point": {
@@ -429,11 +329,11 @@
      28.098163
     ]
    },
-   "waterLevel": 1.91879987717,
+   "waterLevel": 1.91549968719,
    "image": "http://daq.hydrology.gov.np/images/0a4d86552fd0e57c5ab02555b4dc693f",
    "dangerLevel": null,
    "warningLevel": 3.2,
-   "waterLevelOn": "2026-11-29T05:10:00+05:45",
+   "waterLevelOn": "2026-11-29T09:20:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
@@ -448,40 +348,9 @@
    "station": 105
   },
   {
-   "id": 26647776,
-   "createdOn": "2026-11-29T05:25:09.477950+05:45",
-   "modifiedOn": "2026-11-29T05:25:09.477952+05:45",
-   "title": "Tadi Khola at Rautar",
-   "basin": "Narayani",
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     85.311554,
-     27.918694
-    ]
-   },
-   "waterLevel": 0.117400169373,
-   "image": "http://daq.hydrology.gov.np/images/a9820e8ec9d96bd220e9caa29e9f9d74",
-   "dangerLevel": null,
-   "warningLevel": 3.5,
-   "waterLevelOn": "2026-11-29T05:20:00+05:45",
-   "status": "BELOW WARNING LEVEL",
-   "elevation": null,
-   "steady": "STEADY",
-   "description": "Hydrological station with CDCP",
-   "stationSeriesId": 19587,
-   "dataSource": "hydrology.gov.np",
-   "dataSourceId": null,
-   "ward": 3664,
-   "municipality": 28011,
-   "district": 25,
-   "province": 3,
-   "station": 65
-  },
-  {
-   "id": 26647750,
-   "createdOn": "2026-11-29T05:25:09.476695+05:45",
-   "modifiedOn": "2026-11-29T05:25:09.476697+05:45",
+   "id": 26650602,
+   "createdOn": "2026-11-29T09:35:09.105427+05:45",
+   "modifiedOn": "2026-11-29T09:35:09.105430+05:45",
    "title": "Narayani at Devghat",
    "basin": "Narayani",
    "point": {
@@ -491,11 +360,11 @@
      27.71
     ]
    },
-   "waterLevel": 3.17000007629,
+   "waterLevel": 3.24100017548,
    "image": "http://daq.hydrology.gov.np/images/82f9703dad054cae6100809681272696",
    "dangerLevel": 9,
    "warningLevel": 7.3,
-   "waterLevelOn": "2026-11-29T04:50:00+05:45",
+   "waterLevelOn": "2026-11-29T09:00:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
@@ -510,9 +379,133 @@
    "station": 25
   },
   {
-   "id": 26647739,
-   "createdOn": "2026-11-29T05:25:09.476244+05:45",
-   "modifiedOn": "2026-11-29T05:25:09.476247+05:45",
+   "id": 26650592,
+   "createdOn": "2026-11-29T09:35:09.105016+05:45",
+   "modifiedOn": "2026-11-29T09:35:09.105019+05:45",
+   "title": "Lothar Khola at Lothar",
+   "basin": "Narayani",
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.7361,
+     27.5877
+    ]
+   },
+   "waterLevel": 1.27900028229,
+   "image": "http://daq.hydrology.gov.np/images/93f6c4e346f0c03f64410c51ac9f71a0",
+   "dangerLevel": 7,
+   "warningLevel": 6.5,
+   "waterLevelOn": "2026-11-29T09:20:00+05:45",
+   "status": "BELOW WARNING LEVEL",
+   "elevation": 207,
+   "steady": "STEADY",
+   "description": "Hydrological station with RLS",
+   "stationSeriesId": 1318,
+   "dataSource": "hydrology.gov.np",
+   "dataSourceId": null,
+   "ward": 2397,
+   "municipality": 31008,
+   "district": 31,
+   "province": 3,
+   "station": 16
+  },
+  {
+   "id": 26650530,
+   "createdOn": "2026-11-29T09:25:09.012309+05:45",
+   "modifiedOn": "2026-11-29T09:25:09.012311+05:45",
+   "title": "Trishuli at Galchi",
+   "basin": "Narayani",
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.00305,
+     27.802328
+    ]
+   },
+   "waterLevel": 358.921203613,
+   "image": "http://daq.hydrology.gov.np/images/96917ebb6f5c49a5673ea38a1b4fa8e0",
+   "dangerLevel": null,
+   "warningLevel": 367,
+   "waterLevelOn": "2026-11-29T09:20:00+05:45",
+   "status": "BELOW WARNING LEVEL",
+   "elevation": 378,
+   "steady": "STEADY",
+   "description": "RLS from RTS",
+   "stationSeriesId": 36628,
+   "dataSource": "hydrology.gov.np",
+   "dataSourceId": null,
+   "ward": 3089,
+   "municipality": 30004,
+   "district": 26,
+   "province": 3,
+   "station": 281
+  },
+  {
+   "id": 26650529,
+   "createdOn": "2026-11-29T09:25:09.012270+05:45",
+   "modifiedOn": "2026-11-29T09:25:09.012272+05:45",
+   "title": "Trishuli River at Kali Khola",
+   "basin": "Narayani",
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.546,
+     27.833
+    ]
+   },
+   "waterLevel": 2.53199958801,
+   "image": "http://daq.hydrology.gov.np/images/364ef9a4cae0f2a57b48d88b42f579ff",
+   "dangerLevel": 12.1,
+   "warningLevel": 10.8,
+   "waterLevelOn": "2026-11-29T09:20:00+05:45",
+   "status": "BELOW WARNING LEVEL",
+   "elevation": 250,
+   "steady": "STEADY",
+   "description": "MHS",
+   "stationSeriesId": 19583,
+   "dataSource": "hydrology.gov.np",
+   "dataSourceId": null,
+   "ward": 2452,
+   "municipality": 38001,
+   "district": 43,
+   "province": 4,
+   "station": 67
+  },
+  {
+   "id": 26650521,
+   "createdOn": "2026-11-29T09:25:09.011953+05:45",
+   "modifiedOn": "2026-11-29T09:25:09.011955+05:45",
+   "title": "Tadi Khola at Rautar",
+   "basin": "Narayani",
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.311554,
+     27.918694
+    ]
+   },
+   "waterLevel": 0.129400253296,
+   "image": "http://daq.hydrology.gov.np/images/a9820e8ec9d96bd220e9caa29e9f9d74",
+   "dangerLevel": null,
+   "warningLevel": 3.5,
+   "waterLevelOn": "2026-11-29T09:20:00+05:45",
+   "status": "BELOW WARNING LEVEL",
+   "elevation": null,
+   "steady": "STEADY",
+   "description": "Hydrological station with CDCP",
+   "stationSeriesId": 19587,
+   "dataSource": "hydrology.gov.np",
+   "dataSourceId": null,
+   "ward": 3664,
+   "municipality": 28011,
+   "district": 25,
+   "province": 3,
+   "station": 65
+  },
+  {
+   "id": 26650486,
+   "createdOn": "2026-11-29T09:25:09.010398+05:45",
+   "modifiedOn": "2026-11-29T09:25:09.010400+05:45",
    "title": "Manahari Khola at Manahari",
    "basin": "Narayani",
    "point": {
@@ -526,7 +519,7 @@
    "image": "http://daq.hydrology.gov.np/images/dda94e5a1fe05535b24b7907976c7efe",
    "dangerLevel": null,
    "warningLevel": 4.3,
-   "waterLevelOn": "2026-11-29T05:20:00+05:45",
+   "waterLevelOn": "2026-11-29T09:20:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 305,
    "steady": "STEADY",
@@ -539,37 +532,6 @@
    "district": 31,
    "province": 3,
    "station": 116
-  },
-  {
-   "id": 26647731,
-   "createdOn": "2026-11-29T05:25:09.475909+05:45",
-   "modifiedOn": "2026-11-29T05:25:09.475912+05:45",
-   "title": "Lothar Khola at Lothar",
-   "basin": "Narayani",
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     84.7361,
-     27.5877
-    ]
-   },
-   "waterLevel": 1.28100013733,
-   "image": "http://daq.hydrology.gov.np/images/93f6c4e346f0c03f64410c51ac9f71a0",
-   "dangerLevel": 7,
-   "warningLevel": 6.5,
-   "waterLevelOn": "2026-11-29T05:10:00+05:45",
-   "status": "BELOW WARNING LEVEL",
-   "elevation": 207,
-   "steady": "STEADY",
-   "description": "Hydrological station with RLS",
-   "stationSeriesId": 1318,
-   "dataSource": "hydrology.gov.np",
-   "dataSourceId": null,
-   "ward": 2397,
-   "municipality": 31008,
-   "district": 31,
-   "province": 3,
-   "station": 16
   }
  ],
  "alerts": [
@@ -5014,7 +4976,7 @@
   {
    "source": "रातोपाटी",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "source": "अनलाइनखबर",
@@ -5034,17 +4996,17 @@
   {
    "source": "Khabarhub (English)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "source": "The Kathmandu Post",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "source": "incidents",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "source": "rivers",
