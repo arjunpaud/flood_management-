@@ -1,32 +1,68 @@
 {
- "generatedAt": "2026-11-30T02:37:14.470Z",
+ "generatedAt": "2026-11-30T12:13:48.452Z",
  "news": [
+  {
+   "source": "Khabarhub (English)",
+   "sourceId": "khabarhub",
+   "site": "https://english.khabarhub.com",
+   "title": "Bhotekoshi flood victims still living in temporary shelters",
+   "link": "https://english.khabarhub.com/2026/30/577519/",
+   "date": "Mon, 30 Nov 2026 11:51:02 +0000",
+   "ts": 1796039462000
+  },
   {
    "source": "रातोपाटी",
    "sourceId": "ratopati",
    "site": "https://www.ratopati.com",
-   "title": "पशुचौपाया गुमाएका भोजपुरका किसानलाई राहत, आवेदन माग",
-   "link": "https://www.ratopati.com/story/608458/relief-for-bhojpur-farmers-who-lost-livestock-applications-sought",
-   "date": "Mon, 30 Nov 2026 00:17:43 +0000",
-   "ts": 1795997863000
+   "title": "लालपुर्जा गायब प्रकरणको छानबिन गर्न अख्तियारलाई पत्राचार",
+   "link": "https://www.ratopati.com/story/608632/follow-up-letter-to-the-authority-to-investigate-the-missing-red-documents-case",
+   "date": "Mon, 30 Nov 2026 11:45:09 +0000",
+   "ts": 1796039109000
   },
   {
    "source": "अनलाइनखबर",
    "sourceId": "onlinekhabar",
    "site": "https://www.onlinekhabar.com",
-   "title": "हराएको फाइलले खोल्यो पूर्वमुख्यसचिव अर्यालको रहस्य",
-   "link": "https://www.onlinekhabar.com/2026/11/2067099/missing-file-reveals-the-secret-of-former-chief-secretary-aryal",
-   "date": "Sun, 29 Nov 2026 15:59:39 +0000",
-   "ts": 1795967979000
+   "title": "बाढीले पुल बगाएपछि किसानलाई सास्ती",
+   "link": "https://www.onlinekhabar.com/2026/11/2068081/farmers-suffer-after-flood-washes-away-bridge",
+   "date": "Mon, 30 Nov 2026 11:17:07 +0000",
+   "ts": 1796037427000
   },
   {
    "source": "अनलाइनखबर",
    "sourceId": "onlinekhabar",
    "site": "https://www.onlinekhabar.com",
-   "title": "इन्डोनेसियामा भारी वर्षापछि पहिरो र बाढी, चार जनाको मृत्यु",
-   "link": "https://www.onlinekhabar.com/2026/11/2067529/landslides-and-floods-after-heavy-rains-in-indonesia-four-dead",
-   "date": "Sun, 29 Nov 2026 13:06:15 +0000",
-   "ts": 1795957575000
+   "title": "रसुवा बाढी स्मृतिमा ‘हिमालय विपद् स्मारक तथा अनुसन्धान केन्द्र’ स्थापना गरिने",
+   "link": "https://www.onlinekhabar.com/2026/11/2068064/himalayan-disaster-memorial-and-research-center-to-be-established-in-memory-of-rasuwa-flood",
+   "date": "Mon, 30 Nov 2026 10:54:28 +0000",
+   "ts": 1796036068000
+  },
+  {
+   "source": "अनलाइनखबर",
+   "sourceId": "onlinekhabar",
+   "site": "https://www.onlinekhabar.com",
+   "title": "रसुवा-भोटेकोशी बाढी प्रभावित क्षेत्रमा तत्काल नयाँ संरचना बनाउन निषेध गरिने",
+   "link": "https://www.onlinekhabar.com/2026/11/2067954/construction-of-new-structures-in-the-rasuwa-bhotekoshi-flood-affected-areas-will-be-immediately-prohibited",
+   "date": "Mon, 30 Nov 2026 09:01:35 +0000",
+   "ts": 1796029295000
+  },
+  {
+   "source": "अनलाइनखबर",
+   "sourceId": "onlinekhabar",
+   "site": "https://www.onlinekhabar.com",
+   "title": "रसुवा-भोटेकोशी बाढी : क्षतिग्रस्त घर पुनर्निर्माणमा ८ लाखसम्म अनुदान, २५ लाखसम्म ऋण",
+   "link": "https://www.onlinekhabar.com/2026/11/2067933/rasuwa-bhotekoshi-flood-grant-of-up-to-8-lakhs-loan-of-up-to-2-5-lakhs-for-reconstruction-of-damaged-houses",
+   "date": "Mon, 30 Nov 2026 08:47:31 +0000",
+   "ts": 1796028451000
+  },
+  {
+   "source": "अनलाइनखबर",
+   "sourceId": "onlinekhabar",
+   "site": "https://www.onlinekhabar.com",
+   "title": "रसुवा-भोटेकोशी बाढी प्रभावित क्षेत्रका व्यवसाय पुनर्स्थापनामा १ करोडसम्म थप कर्जा दिइने",
+   "link": "https://www.onlinekhabar.com/2026/11/2067918/additional-loans-of-up-to-10-million-will-be-provided-for-the-rehabilitation-of-businesses-in-the-flood-affected-areas-of-rasuwa-bhotekoshi",
+   "date": "Mon, 30 Nov 2026 08:32:10 +0000",
+   "ts": 1796027530000
   },
   {
    "source": "The Kathmandu Post",
@@ -61,15 +97,6 @@
    "site": "https://kathmandupost.com",
    "title": "Three months after Bhotekoshi flood, Rasuwa remains cut off by road",
    "link": "https://kathmandupost.com/national/2026/11/29/three-months-after-bhotekoshi-flood-rasuwa-remains-cut-off-by-road",
-   "date": "",
-   "ts": 0
-  },
-  {
-   "source": "The Kathmandu Post",
-   "sourceId": "kathmandupost",
-   "site": "https://kathmandupost.com",
-   "title": "On Langtang Lirung, locating the source of Nepal’s Bhotekoshi disaster",
-   "link": "https://kathmandupost.com/climate-environment/2026/11/29/on-langtang-lirung-locating-the-source-of-nepal-s-bhotekoshi-disaster",
    "date": "",
    "ts": 0
   }
@@ -266,44 +293,6 @@
    "updatedBy": null
   },
   {
-   "id": 96393,
-   "title": "Heavy Rainfall at Kageshwori Manahora Municipality-9",
-   "wards": [
-    3837
-   ],
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     85.37856,
-     27.69912
-    ]
-   },
-   "createdOn": "2026-11-12T08:45:05.365564+05:45",
-   "modifiedOn": "2026-11-12T08:45:05.365582+05:45",
-   "titleNe": "बाग्मती, काठमाण्डौ, कागेश्वरी मनोहरा-९ मा भारीवर्षा",
-   "description": null,
-   "cause": null,
-   "verified": true,
-   "verificationMessage": null,
-   "approved": true,
-   "polygon": null,
-   "incidentOn": "2026-11-11T00:00:00+05:45",
-   "reportedOn": "2026-11-12T08:37:21+05:45",
-   "streetAddress": "",
-   "detail": null,
-   "needFollowup": false,
-   "region": null,
-   "regionId": null,
-   "dataSourceId": 92437,
-   "dataSource": "drr_api",
-   "source": "other",
-   "event": null,
-   "hazard": 14,
-   "loss": 491122,
-   "createdBy": null,
-   "updatedBy": null
-  },
-  {
    "id": 96402,
    "title": "Landslide at Resunga Municipality-14",
    "wards": [
@@ -340,13 +329,51 @@
    "loss": 491131,
    "createdBy": null,
    "updatedBy": null
+  },
+  {
+   "id": 96393,
+   "title": "Heavy Rainfall at Kageshwori Manahora Municipality-9",
+   "wards": [
+    3837
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.37856,
+     27.69912
+    ]
+   },
+   "createdOn": "2026-11-12T08:45:05.365564+05:45",
+   "modifiedOn": "2026-11-12T08:45:05.365582+05:45",
+   "titleNe": "बाग्मती, काठमाण्डौ, कागेश्वरी मनोहरा-९ मा भारीवर्षा",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2026-11-11T00:00:00+05:45",
+   "reportedOn": "2026-11-12T08:37:21+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 92437,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 14,
+   "loss": 491122,
+   "createdBy": null,
+   "updatedBy": null
   }
  ],
  "rivers": [
   {
-   "id": 26666749,
-   "createdOn": "2026-11-30T08:15:11.593545+05:45",
-   "modifiedOn": "2026-11-30T08:15:11.593547+05:45",
+   "id": 26673808,
+   "createdOn": "2026-11-30T17:55:09.856206+05:45",
+   "modifiedOn": "2026-11-30T17:55:09.856208+05:45",
    "title": "Trishuli at Galchi",
    "basin": "Narayani",
    "point": {
@@ -356,11 +383,11 @@
      27.802328
     ]
    },
-   "waterLevel": 358.833709717,
+   "waterLevel": 358.87802124,
    "image": "http://daq.hydrology.gov.np/images/96917ebb6f5c49a5673ea38a1b4fa8e0",
    "dangerLevel": null,
    "warningLevel": 367,
-   "waterLevelOn": "2026-11-30T08:10:00+05:45",
+   "waterLevelOn": "2026-11-30T17:40:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 378,
    "steady": "STEADY",
@@ -375,9 +402,9 @@
    "station": 281
   },
   {
-   "id": 26666748,
-   "createdOn": "2026-11-30T08:15:11.593506+05:45",
-   "modifiedOn": "2026-11-30T08:15:11.593508+05:45",
+   "id": 26673807,
+   "createdOn": "2026-11-30T17:55:09.856169+05:45",
+   "modifiedOn": "2026-11-30T17:55:09.856171+05:45",
    "title": "Trishuli River at Kali Khola",
    "basin": "Narayani",
    "point": {
@@ -387,11 +414,11 @@
      27.833
     ]
    },
-   "waterLevel": 2.40299987793,
+   "waterLevel": 2.39999961853,
    "image": "http://daq.hydrology.gov.np/images/364ef9a4cae0f2a57b48d88b42f579ff",
    "dangerLevel": 12.1,
    "warningLevel": 10.8,
-   "waterLevelOn": "2026-11-30T08:10:00+05:45",
+   "waterLevelOn": "2026-11-30T17:40:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 250,
    "steady": "STEADY",
@@ -406,9 +433,9 @@
    "station": 67
   },
   {
-   "id": 26666747,
-   "createdOn": "2026-11-30T08:15:11.593468+05:45",
-   "modifiedOn": "2026-11-30T08:15:11.593470+05:45",
+   "id": 26673806,
+   "createdOn": "2026-11-30T17:55:09.856132+05:45",
+   "modifiedOn": "2026-11-30T17:55:09.856134+05:45",
    "title": "Trishuli Khola at Dhunche",
    "basin": "Narayani",
    "point": {
@@ -418,11 +445,11 @@
      28.098163
     ]
    },
-   "waterLevel": 1.91889953613,
+   "waterLevel": 1.91899967194,
    "image": "http://daq.hydrology.gov.np/images/0a4d86552fd0e57c5ab02555b4dc693f",
    "dangerLevel": null,
    "warningLevel": 3.2,
-   "waterLevelOn": "2026-11-30T08:00:00+05:45",
+   "waterLevelOn": "2026-11-30T17:40:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
@@ -437,9 +464,9 @@
    "station": 105
   },
   {
-   "id": 26666740,
-   "createdOn": "2026-11-30T08:15:11.593192+05:45",
-   "modifiedOn": "2026-11-30T08:15:11.593195+05:45",
+   "id": 26673798,
+   "createdOn": "2026-11-30T17:55:09.855822+05:45",
+   "modifiedOn": "2026-11-30T17:55:09.855824+05:45",
    "title": "Tadi Khola at Rautar",
    "basin": "Narayani",
    "point": {
@@ -449,11 +476,11 @@
      27.918694
     ]
    },
-   "waterLevel": 0.11040019989,
+   "waterLevel": 0.0607004165649,
    "image": "http://daq.hydrology.gov.np/images/a9820e8ec9d96bd220e9caa29e9f9d74",
    "dangerLevel": null,
    "warningLevel": 3.5,
-   "waterLevelOn": "2026-11-30T08:10:00+05:45",
+   "waterLevelOn": "2026-11-30T17:40:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
@@ -468,9 +495,9 @@
    "station": 65
   },
   {
-   "id": 26666712,
-   "createdOn": "2026-11-30T08:15:11.591879+05:45",
-   "modifiedOn": "2026-11-30T08:15:11.591881+05:45",
+   "id": 26673769,
+   "createdOn": "2026-11-30T17:55:09.854532+05:45",
+   "modifiedOn": "2026-11-30T17:55:09.854534+05:45",
    "title": "Narayani at Devghat",
    "basin": "Narayani",
    "point": {
@@ -480,11 +507,11 @@
      27.71
     ]
    },
-   "waterLevel": 3.26200008392,
+   "waterLevel": 3.12300014496,
    "image": "http://daq.hydrology.gov.np/images/82f9703dad054cae6100809681272696",
    "dangerLevel": 9,
    "warningLevel": 7.3,
-   "waterLevelOn": "2026-11-30T07:50:00+05:45",
+   "waterLevelOn": "2026-11-30T17:20:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
@@ -499,9 +526,9 @@
    "station": 25
   },
   {
-   "id": 26666702,
-   "createdOn": "2026-11-30T08:15:11.591472+05:45",
-   "modifiedOn": "2026-11-30T08:15:11.591474+05:45",
+   "id": 26673759,
+   "createdOn": "2026-11-30T17:55:09.854144+05:45",
+   "modifiedOn": "2026-11-30T17:55:09.854146+05:45",
    "title": "Manahari Khola at Manahari",
    "basin": "Narayani",
    "point": {
@@ -511,11 +538,11 @@
      27.548673
     ]
    },
-   "waterLevel": 0.724999427795,
+   "waterLevel": 0.736999511719,
    "image": "http://daq.hydrology.gov.np/images/dda94e5a1fe05535b24b7907976c7efe",
    "dangerLevel": null,
    "warningLevel": 4.3,
-   "waterLevelOn": "2026-11-30T08:10:00+05:45",
+   "waterLevelOn": "2026-11-30T17:40:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 305,
    "steady": "STEADY",
@@ -530,9 +557,9 @@
    "station": 116
   },
   {
-   "id": 26666694,
-   "createdOn": "2026-11-30T08:15:11.591155+05:45",
-   "modifiedOn": "2026-11-30T08:15:11.591158+05:45",
+   "id": 26673752,
+   "createdOn": "2026-11-30T17:55:09.853869+05:45",
+   "modifiedOn": "2026-11-30T17:55:09.853871+05:45",
    "title": "Lothar Khola at Lothar",
    "basin": "Narayani",
    "point": {
@@ -542,11 +569,11 @@
      27.5877
     ]
    },
-   "waterLevel": 1.27799987793,
+   "waterLevel": 1.27500009537,
    "image": "http://daq.hydrology.gov.np/images/93f6c4e346f0c03f64410c51ac9f71a0",
    "dangerLevel": 7,
    "warningLevel": 6.5,
-   "waterLevelOn": "2026-11-30T08:00:00+05:45",
+   "waterLevelOn": "2026-11-30T17:40:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 207,
    "steady": "STEADY",
@@ -561,35 +588,35 @@
    "station": 16
   },
   {
-   "id": 26666653,
-   "createdOn": "2026-11-30T08:15:11.589483+05:45",
-   "modifiedOn": "2026-11-30T08:15:11.589485+05:45",
-   "title": "East Rapti at Rajaiya",
-   "basin": "Narayani",
+   "id": 26673693,
+   "createdOn": "2026-11-30T17:55:09.851334+05:45",
+   "modifiedOn": "2026-11-30T17:55:09.851336+05:45",
+   "title": "Bhote Koshi at Bahrabise",
+   "basin": "Koshi",
    "point": {
     "type": "Point",
     "coordinates": [
-     84.97,
-     27.44
+     85.899324,
+     27.786773
     ]
    },
-   "waterLevel": 0.680999755859,
-   "image": "http://daq.hydrology.gov.np/images/6b3873a603048aca368d9d8fe8e5ca1d",
-   "dangerLevel": 3.7,
-   "warningLevel": 3.3,
-   "waterLevelOn": "2026-11-30T08:00:00+05:45",
+   "waterLevel": 0.529000282288,
+   "image": "http://daq.hydrology.gov.np/images/1fa9f7b4833192d038492298d9a42cc7",
+   "dangerLevel": 3.6,
+   "warningLevel": 3.1,
+   "waterLevelOn": "2026-11-30T17:40:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
-   "description": "Station under PPCR",
-   "stationSeriesId": 3733,
+   "description": "CDCP with RLS",
+   "stationSeriesId": 1640,
    "dataSource": "hydrology.gov.np",
    "dataSourceId": null,
-   "ward": 2364,
-   "municipality": 31004,
-   "district": 31,
+   "ward": 2879,
+   "municipality": 23002,
+   "district": 24,
    "province": 3,
-   "station": 70
+   "station": 91
   }
  ],
  "alerts": [
@@ -5039,7 +5066,7 @@
   {
    "source": "अनलाइनखबर",
    "ok": true,
-   "count": 2
+   "count": 5
   },
   {
    "source": "नागरिक",
@@ -5053,13 +5080,13 @@
   },
   {
    "source": "Khabarhub (English)",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 1
   },
   {
    "source": "The Kathmandu Post",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "source": "incidents",
