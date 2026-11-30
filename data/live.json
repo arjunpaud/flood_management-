@@ -1,6 +1,15 @@
 {
- "generatedAt": "2026-11-29T21:00:19.431Z",
+ "generatedAt": "2026-11-30T02:37:14.470Z",
  "news": [
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "पशुचौपाया गुमाएका भोजपुरका किसानलाई राहत, आवेदन माग",
+   "link": "https://www.ratopati.com/story/608458/relief-for-bhojpur-farmers-who-lost-livestock-applications-sought",
+   "date": "Mon, 30 Nov 2026 00:17:43 +0000",
+   "ts": 1795997863000
+  },
   {
    "source": "अनलाइनखबर",
    "sourceId": "onlinekhabar",
@@ -11,15 +20,6 @@
    "ts": 1795967979000
   },
   {
-   "source": "रातोपाटी",
-   "sourceId": "ratopati",
-   "site": "https://www.ratopati.com",
-   "title": "धादिङमा वृद्धको हत्या आरोपमा छिमेकी पक्राउ",
-   "link": "https://www.ratopati.com/story/608439/neighbor-arrested-for-murdering-elderly-man-in-dhading",
-   "date": "Sun, 29 Nov 2026 15:12:42 +0000",
-   "ts": 1795965162000
-  },
-  {
    "source": "अनलाइनखबर",
    "sourceId": "onlinekhabar",
    "site": "https://www.onlinekhabar.com",
@@ -27,6 +27,15 @@
    "link": "https://www.onlinekhabar.com/2026/11/2067529/landslides-and-floods-after-heavy-rains-in-indonesia-four-dead",
    "date": "Sun, 29 Nov 2026 13:06:15 +0000",
    "ts": 1795957575000
+  },
+  {
+   "source": "The Kathmandu Post",
+   "sourceId": "kathmandupost",
+   "site": "https://kathmandupost.com",
+   "title": "Britain’s ambassador on festivals, floods and foreign investment",
+   "link": "https://kathmandupost.com/interviews/2026/11/30/britain-s-ambassador-on-festivals-floods-and-foreign-investment",
+   "date": "",
+   "ts": 0
   },
   {
    "source": "The Kathmandu Post",
@@ -335,9 +344,9 @@
  ],
  "rivers": [
   {
-   "id": 26662678,
-   "createdOn": "2026-11-30T02:45:12.403520+05:45",
-   "modifiedOn": "2026-11-30T02:45:12.403522+05:45",
+   "id": 26666749,
+   "createdOn": "2026-11-30T08:15:11.593545+05:45",
+   "modifiedOn": "2026-11-30T08:15:11.593547+05:45",
    "title": "Trishuli at Galchi",
    "basin": "Narayani",
    "point": {
@@ -347,11 +356,11 @@
      27.802328
     ]
    },
-   "waterLevel": 358.861114502,
+   "waterLevel": 358.833709717,
    "image": "http://daq.hydrology.gov.np/images/96917ebb6f5c49a5673ea38a1b4fa8e0",
    "dangerLevel": null,
    "warningLevel": 367,
-   "waterLevelOn": "2026-11-30T02:40:00+05:45",
+   "waterLevelOn": "2026-11-30T08:10:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 378,
    "steady": "STEADY",
@@ -366,9 +375,9 @@
    "station": 281
   },
   {
-   "id": 26662677,
-   "createdOn": "2026-11-30T02:45:12.403481+05:45",
-   "modifiedOn": "2026-11-30T02:45:12.403483+05:45",
+   "id": 26666748,
+   "createdOn": "2026-11-30T08:15:11.593506+05:45",
+   "modifiedOn": "2026-11-30T08:15:11.593508+05:45",
    "title": "Trishuli River at Kali Khola",
    "basin": "Narayani",
    "point": {
@@ -378,11 +387,11 @@
      27.833
     ]
    },
-   "waterLevel": 2.34999847412,
+   "waterLevel": 2.40299987793,
    "image": "http://daq.hydrology.gov.np/images/364ef9a4cae0f2a57b48d88b42f579ff",
    "dangerLevel": 12.1,
    "warningLevel": 10.8,
-   "waterLevelOn": "2026-11-30T02:40:00+05:45",
+   "waterLevelOn": "2026-11-30T08:10:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 250,
    "steady": "STEADY",
@@ -397,9 +406,9 @@
    "station": 67
   },
   {
-   "id": 26662676,
-   "createdOn": "2026-11-30T02:45:12.403443+05:45",
-   "modifiedOn": "2026-11-30T02:45:12.403445+05:45",
+   "id": 26666747,
+   "createdOn": "2026-11-30T08:15:11.593468+05:45",
+   "modifiedOn": "2026-11-30T08:15:11.593470+05:45",
    "title": "Trishuli Khola at Dhunche",
    "basin": "Narayani",
    "point": {
@@ -409,11 +418,11 @@
      28.098163
     ]
    },
-   "waterLevel": 1.91759967804,
+   "waterLevel": 1.91889953613,
    "image": "http://daq.hydrology.gov.np/images/0a4d86552fd0e57c5ab02555b4dc693f",
    "dangerLevel": null,
    "warningLevel": 3.2,
-   "waterLevelOn": "2026-11-30T02:30:00+05:45",
+   "waterLevelOn": "2026-11-30T08:00:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
@@ -428,9 +437,9 @@
    "station": 105
   },
   {
-   "id": 26662668,
-   "createdOn": "2026-11-30T02:45:12.403130+05:45",
-   "modifiedOn": "2026-11-30T02:45:12.403132+05:45",
+   "id": 26666740,
+   "createdOn": "2026-11-30T08:15:11.593192+05:45",
+   "modifiedOn": "2026-11-30T08:15:11.593195+05:45",
    "title": "Tadi Khola at Rautar",
    "basin": "Narayani",
    "point": {
@@ -440,11 +449,11 @@
      27.918694
     ]
    },
-   "waterLevel": 0.105799674988,
+   "waterLevel": 0.11040019989,
    "image": "http://daq.hydrology.gov.np/images/a9820e8ec9d96bd220e9caa29e9f9d74",
    "dangerLevel": null,
    "warningLevel": 3.5,
-   "waterLevelOn": "2026-11-30T02:40:00+05:45",
+   "waterLevelOn": "2026-11-30T08:10:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
@@ -459,9 +468,9 @@
    "station": 65
   },
   {
-   "id": 26662641,
-   "createdOn": "2026-11-30T02:45:12.402034+05:45",
-   "modifiedOn": "2026-11-30T02:45:12.402037+05:45",
+   "id": 26666712,
+   "createdOn": "2026-11-30T08:15:11.591879+05:45",
+   "modifiedOn": "2026-11-30T08:15:11.591881+05:45",
    "title": "Narayani at Devghat",
    "basin": "Narayani",
    "point": {
@@ -471,11 +480,11 @@
      27.71
     ]
    },
-   "waterLevel": 3.19899940491,
+   "waterLevel": 3.26200008392,
    "image": "http://daq.hydrology.gov.np/images/82f9703dad054cae6100809681272696",
    "dangerLevel": 9,
    "warningLevel": 7.3,
-   "waterLevelOn": "2026-11-30T02:10:00+05:45",
+   "waterLevelOn": "2026-11-30T07:50:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
@@ -490,9 +499,9 @@
    "station": 25
   },
   {
-   "id": 26662630,
-   "createdOn": "2026-11-30T02:45:12.401413+05:45",
-   "modifiedOn": "2026-11-30T02:45:12.401415+05:45",
+   "id": 26666702,
+   "createdOn": "2026-11-30T08:15:11.591472+05:45",
+   "modifiedOn": "2026-11-30T08:15:11.591474+05:45",
    "title": "Manahari Khola at Manahari",
    "basin": "Narayani",
    "point": {
@@ -502,11 +511,11 @@
      27.548673
     ]
    },
-   "waterLevel": 0.731999397278,
+   "waterLevel": 0.724999427795,
    "image": "http://daq.hydrology.gov.np/images/dda94e5a1fe05535b24b7907976c7efe",
    "dangerLevel": null,
    "warningLevel": 4.3,
-   "waterLevelOn": "2026-11-30T02:40:00+05:45",
+   "waterLevelOn": "2026-11-30T08:10:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 305,
    "steady": "STEADY",
@@ -521,9 +530,9 @@
    "station": 116
   },
   {
-   "id": 26662622,
-   "createdOn": "2026-11-30T02:45:12.401071+05:45",
-   "modifiedOn": "2026-11-30T02:45:12.401073+05:45",
+   "id": 26666694,
+   "createdOn": "2026-11-30T08:15:11.591155+05:45",
+   "modifiedOn": "2026-11-30T08:15:11.591158+05:45",
    "title": "Lothar Khola at Lothar",
    "basin": "Narayani",
    "point": {
@@ -533,11 +542,11 @@
      27.5877
     ]
    },
-   "waterLevel": 1.27699995041,
+   "waterLevel": 1.27799987793,
    "image": "http://daq.hydrology.gov.np/images/93f6c4e346f0c03f64410c51ac9f71a0",
    "dangerLevel": 7,
    "warningLevel": 6.5,
-   "waterLevelOn": "2026-11-30T02:30:00+05:45",
+   "waterLevelOn": "2026-11-30T08:00:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 207,
    "steady": "STEADY",
@@ -550,6 +559,37 @@
    "district": 31,
    "province": 3,
    "station": 16
+  },
+  {
+   "id": 26666653,
+   "createdOn": "2026-11-30T08:15:11.589483+05:45",
+   "modifiedOn": "2026-11-30T08:15:11.589485+05:45",
+   "title": "East Rapti at Rajaiya",
+   "basin": "Narayani",
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.97,
+     27.44
+    ]
+   },
+   "waterLevel": 0.680999755859,
+   "image": "http://daq.hydrology.gov.np/images/6b3873a603048aca368d9d8fe8e5ca1d",
+   "dangerLevel": 3.7,
+   "warningLevel": 3.3,
+   "waterLevelOn": "2026-11-30T08:00:00+05:45",
+   "status": "BELOW WARNING LEVEL",
+   "elevation": null,
+   "steady": "STEADY",
+   "description": "Station under PPCR",
+   "stationSeriesId": 3733,
+   "dataSource": "hydrology.gov.np",
+   "dataSourceId": null,
+   "ward": 2364,
+   "municipality": 31004,
+   "district": 31,
+   "province": 3,
+   "station": 70
   }
  ],
  "alerts": [
@@ -5019,7 +5059,7 @@
   {
    "source": "The Kathmandu Post",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "source": "incidents",
@@ -5029,7 +5069,7 @@
   {
    "source": "rivers",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "source": "alerts",
