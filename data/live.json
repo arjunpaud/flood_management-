@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T17:58:44.442Z",
+ "generatedAt": "2026-12-05T00:37:05.576Z",
  "news": [
   {
    "source": "रातोपाटी",
@@ -59,10 +59,10 @@
    "source": "सेतोपाटी",
    "sourceId": "setopati",
    "site": "https://www.setopati.com",
-   "title": "बाढीले लेखापाल बेपत्ता पारेको डेढ महिनापछि गोसाईंकुण्डमा अर्को कर्मचारी खटाउने निर्णय",
+   "title": "बाढीले लेखापाल बेपत्ता पारेको तीन महिनापछि गोसाईंकुण्डमा अर्को कर्मचारी खटाउने निर्णय",
    "link": "https://www.setopati.com/politics/404028",
-   "date": "Fri, 04 Dec 2026 19:25:34 +0545",
-   "ts": 1796391634000
+   "date": "Fri, 04 Dec 2026 19:25:00 +0545",
+   "ts": 1796391600000
   },
   {
    "source": "The Kathmandu Post",
@@ -315,9 +315,9 @@
  ],
  "rivers": [
   {
-   "id": 26748844,
-   "createdOn": "2026-12-04T23:35:09.651240+05:45",
-   "modifiedOn": "2026-12-04T23:35:09.651242+05:45",
+   "id": 26753654,
+   "createdOn": "2026-12-05T06:15:11.893962+05:45",
+   "modifiedOn": "2026-12-05T06:15:11.893966+05:45",
    "title": "Trishuli River at Kali Khola",
    "basin": "Narayani",
    "point": {
@@ -327,11 +327,11 @@
      27.833
     ]
    },
-   "waterLevel": 2.44499969482,
+   "waterLevel": 2.4109992981,
    "image": "http://daq.hydrology.gov.np/images/364ef9a4cae0f2a57b48d88b42f579ff",
    "dangerLevel": 12.1,
    "warningLevel": 10.8,
-   "waterLevelOn": "2026-12-04T23:30:00+05:45",
+   "waterLevelOn": "2026-12-05T06:10:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 250,
    "steady": "STEADY",
@@ -346,9 +346,9 @@
    "station": 67
   },
   {
-   "id": 26748843,
-   "createdOn": "2026-12-04T23:35:09.651202+05:45",
-   "modifiedOn": "2026-12-04T23:35:09.651204+05:45",
+   "id": 26753653,
+   "createdOn": "2026-12-05T06:15:11.893923+05:45",
+   "modifiedOn": "2026-12-05T06:15:11.893925+05:45",
    "title": "Trishuli Khola at Dhunche",
    "basin": "Narayani",
    "point": {
@@ -358,11 +358,11 @@
      28.098163
     ]
    },
-   "waterLevel": 1.90589952469,
+   "waterLevel": 1.90289974213,
    "image": "http://daq.hydrology.gov.np/images/0a4d86552fd0e57c5ab02555b4dc693f",
    "dangerLevel": null,
    "warningLevel": 3.2,
-   "waterLevelOn": "2026-12-04T23:20:00+05:45",
+   "waterLevelOn": "2026-12-05T06:00:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
@@ -377,9 +377,9 @@
    "station": 105
   },
   {
-   "id": 26748835,
-   "createdOn": "2026-12-04T23:35:09.650892+05:45",
-   "modifiedOn": "2026-12-04T23:35:09.650894+05:45",
+   "id": 26753646,
+   "createdOn": "2026-12-05T06:15:11.893611+05:45",
+   "modifiedOn": "2026-12-05T06:15:11.893614+05:45",
    "title": "Tadi Khola at Rautar",
    "basin": "Narayani",
    "point": {
@@ -389,11 +389,11 @@
      27.918694
     ]
    },
-   "waterLevel": 0.089599609375,
+   "waterLevel": 0.0944995880127,
    "image": "http://daq.hydrology.gov.np/images/a9820e8ec9d96bd220e9caa29e9f9d74",
    "dangerLevel": null,
    "warningLevel": 3.5,
-   "waterLevelOn": "2026-12-04T23:30:00+05:45",
+   "waterLevelOn": "2026-12-05T06:10:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
@@ -408,9 +408,9 @@
    "station": 65
   },
   {
-   "id": 26748804,
-   "createdOn": "2026-12-04T23:35:09.649478+05:45",
-   "modifiedOn": "2026-12-04T23:35:09.649481+05:45",
+   "id": 26753621,
+   "createdOn": "2026-12-05T06:15:11.892531+05:45",
+   "modifiedOn": "2026-12-05T06:15:11.892533+05:45",
    "title": "Narayani at Devghat",
    "basin": "Narayani",
    "point": {
@@ -420,11 +420,11 @@
      27.71
     ]
    },
-   "waterLevel": 3.19600009918,
+   "waterLevel": 3.17299938202,
    "image": "http://daq.hydrology.gov.np/images/82f9703dad054cae6100809681272696",
    "dangerLevel": 9,
    "warningLevel": 7.3,
-   "waterLevelOn": "2026-12-04T23:00:00+05:45",
+   "waterLevelOn": "2026-12-05T05:40:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
@@ -439,9 +439,9 @@
    "station": 25
   },
   {
-   "id": 26748793,
-   "createdOn": "2026-12-04T23:35:09.649047+05:45",
-   "modifiedOn": "2026-12-04T23:35:09.649049+05:45",
+   "id": 26753610,
+   "createdOn": "2026-12-05T06:15:11.892025+05:45",
+   "modifiedOn": "2026-12-05T06:15:11.892028+05:45",
    "title": "Manahari Khola at Manahari",
    "basin": "Narayani",
    "point": {
@@ -451,11 +451,11 @@
      27.548673
     ]
    },
-   "waterLevel": 0.717000007629,
+   "waterLevel": 0.720999717712,
    "image": "http://daq.hydrology.gov.np/images/dda94e5a1fe05535b24b7907976c7efe",
    "dangerLevel": null,
    "warningLevel": 4.3,
-   "waterLevelOn": "2026-12-04T23:30:00+05:45",
+   "waterLevelOn": "2026-12-05T06:10:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 305,
    "steady": "STEADY",
@@ -470,9 +470,9 @@
    "station": 116
   },
   {
-   "id": 26748786,
-   "createdOn": "2026-12-04T23:35:09.648747+05:45",
-   "modifiedOn": "2026-12-04T23:35:09.648749+05:45",
+   "id": 26753604,
+   "createdOn": "2026-12-05T06:15:11.891763+05:45",
+   "modifiedOn": "2026-12-05T06:15:11.891765+05:45",
    "title": "Lothar Khola at Lothar",
    "basin": "Narayani",
    "point": {
@@ -486,7 +486,7 @@
    "image": "http://daq.hydrology.gov.np/images/93f6c4e346f0c03f64410c51ac9f71a0",
    "dangerLevel": 7,
    "warningLevel": 6.5,
-   "waterLevelOn": "2026-12-04T23:20:00+05:45",
+   "waterLevelOn": "2026-12-05T06:00:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 207,
    "steady": "STEADY",
@@ -501,9 +501,9 @@
    "station": 16
   },
   {
-   "id": 26748518,
-   "createdOn": "2026-12-04T23:15:10.053928+05:45",
-   "modifiedOn": "2026-12-04T23:15:10.053930+05:45",
+   "id": 26753562,
+   "createdOn": "2026-12-05T06:15:11.889950+05:45",
+   "modifiedOn": "2026-12-05T06:15:11.889952+05:45",
    "title": "East Rapti at Rajaiya",
    "basin": "Narayani",
    "point": {
@@ -513,11 +513,11 @@
      27.44
     ]
    },
-   "waterLevel": 0.824999809265,
+   "waterLevel": 0.692999839783,
    "image": "http://daq.hydrology.gov.np/images/6b3873a603048aca368d9d8fe8e5ca1d",
    "dangerLevel": 3.7,
    "warningLevel": 3.3,
-   "waterLevelOn": "2026-12-04T23:00:00+05:45",
+   "waterLevelOn": "2026-12-05T06:00:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
