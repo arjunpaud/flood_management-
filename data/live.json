@@ -1,23 +1,23 @@
 {
- "generatedAt": "2026-12-12T10:17:36.392Z",
+ "generatedAt": "2026-12-13T02:02:12.107Z",
  "news": [
   {
-   "source": "The Kathmandu Post",
-   "sourceId": "kathmandupost",
-   "site": "https://kathmandupost.com",
-   "title": "Bailey bridge reopens Trishuli crossing 108 days after floods",
-   "link": "https://kathmandupost.com/national/2026/12/11/bailey-bridge-reopens-trishuli-crossing-108-days-after-floods",
-   "date": "",
-   "ts": 0
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "भोटेकोशी बाढीप्रभावित क्षेत्रको पुनःनिर्माण र पर्यटन प्रवर्द्धनका लागि पाँचबुँदे निर्णय",
+   "link": "https://www.ratopati.com/story/611365/five-point-decision-for-reconstruction-of-bhotekoshi-flood-affected-areas-and-promotion-of-tourism",
+   "date": "Sat, 12 Dec 2026 14:51:32 +0000",
+   "ts": 1797087092000
   },
   {
-   "source": "The Kathmandu Post",
-   "sourceId": "kathmandupost",
-   "site": "https://kathmandupost.com",
-   "title": "IMF approves $105 million emergency financing for Nepal after floods",
-   "link": "https://kathmandupost.com/money/2026/12/11/imf-approves-105-million-emergency-financing-for-nepal-after-floods",
-   "date": "",
-   "ts": 0
+   "source": "अनलाइनखबर",
+   "sourceId": "onlinekhabar",
+   "site": "https://www.onlinekhabar.com",
+   "title": "भोटेकोशी बाढी प्रभावित क्षेत्रको पुन:निर्माणसँगै पर्यटन प्रवर्द्धन गर्ने निर्णय",
+   "link": "https://www.onlinekhabar.com/2026/12/2075964/decision-to-promote-tourism-along-with-reconstruction-of-bhotekoshi-flood-affected-areas",
+   "date": "Sat, 12 Dec 2026 14:33:24 +0000",
+   "ts": 1797086004000
   }
  ],
  "incidents": [
@@ -4617,12 +4617,12 @@
   {
    "source": "रातोपाटी",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "source": "अनलाइनखबर",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "source": "नागरिक",
@@ -4642,7 +4642,7 @@
   {
    "source": "The Kathmandu Post",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "source": "incidents",
