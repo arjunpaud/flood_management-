@@ -1,26 +1,64 @@
 {
- "generatedAt": "2026-12-13T02:02:12.107Z",
+ "generatedAt": "2026-12-13T15:52:42.035Z",
  "news": [
   {
    "source": "रातोपाटी",
    "sourceId": "ratopati",
    "site": "https://www.ratopati.com",
-   "title": "भोटेकोशी बाढीप्रभावित क्षेत्रको पुनःनिर्माण र पर्यटन प्रवर्द्धनका लागि पाँचबुँदे निर्णय",
-   "link": "https://www.ratopati.com/story/611365/five-point-decision-for-reconstruction-of-bhotekoshi-flood-affected-areas-and-promotion-of-tourism",
-   "date": "Sat, 12 Dec 2026 14:51:32 +0000",
-   "ts": 1797087092000
+   "title": "बाढी प्रभावित दुई हजार १६७ लाभग्राहीसँग अनुदान सम्झौता",
+   "link": "https://www.ratopati.com/story/611559/grant-agreements-signed-with-2167-flood-affected-beneficiaries",
+   "date": "Sun, 13 Dec 2026 14:32:16 +0000",
+   "ts": 1797172336000
   },
   {
    "source": "अनलाइनखबर",
    "sourceId": "onlinekhabar",
    "site": "https://www.onlinekhabar.com",
-   "title": "भोटेकोशी बाढी प्रभावित क्षेत्रको पुन:निर्माणसँगै पर्यटन प्रवर्द्धन गर्ने निर्णय",
-   "link": "https://www.onlinekhabar.com/2026/12/2075964/decision-to-promote-tourism-along-with-reconstruction-of-bhotekoshi-flood-affected-areas",
-   "date": "Sat, 12 Dec 2026 14:33:24 +0000",
-   "ts": 1797086004000
+   "title": "भोटेकोशी बाढी : ३० जनाको शव परिवारलाई बुझाइयो",
+   "link": "https://www.onlinekhabar.com/2026/12/2076390/bhotekoshi-flood-bodies-of-30-people-handed-over-to-families",
+   "date": "Sun, 13 Dec 2026 11:22:35 +0000",
+   "ts": 1797160955000
   }
  ],
  "incidents": [
+  {
+   "id": 97000,
+   "title": "Landslide at Barahtal Rural Municipality-8",
+   "wards": [
+    2620
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     81.50876,
+     28.65047
+    ]
+   },
+   "createdOn": "2026-12-13T10:01:04.406538+05:45",
+   "modifiedOn": "2026-12-13T10:01:04.406550+05:45",
+   "titleNe": "कर्णाली, सुर्खेत, बराहताल-८ मा पहिरो",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2026-12-12T00:00:00+05:45",
+   "reportedOn": "2026-12-13T09:43:22+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 93065,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 17,
+   "loss": 492461,
+   "createdBy": null,
+   "updatedBy": null
+  },
   {
    "id": 96901,
    "title": "Landslide at Mathagadhi Rural Municipality-1",
@@ -4647,7 +4685,7 @@
   {
    "source": "incidents",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "source": "rivers",
