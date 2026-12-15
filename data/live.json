@@ -1,14 +1,59 @@
 {
- "generatedAt": "2026-12-15T00:07:13.282Z",
+ "generatedAt": "2026-12-15T19:26:34.466Z",
  "news": [
   {
    "source": "अनलाइनखबर",
    "sourceId": "onlinekhabar",
    "site": "https://www.onlinekhabar.com",
-   "title": "कक्षाकोठाबाटै हराएका बालकको खोजीमा प्रहरीको विशेष अभियान",
-   "link": "https://www.onlinekhabar.com/2026/12/2077250/police-launch-special-operation-to-search-for-missing-child-from-classroom",
-   "date": "Mon, 14 Dec 2026 13:25:06 +0000",
-   "ts": 1797254706000
+   "title": "रोल्पाबाट हर्क साम्पाङको प्रश्न- भोटेकोशी बाढीपीडितले राहत पाउनुपर्दैन ?",
+   "link": "https://www.onlinekhabar.com/2026/12/2077962/hark-sampangs-question-from-rolpa-shouldnt-the-bhotekoshi-flood-victims-receive-relief",
+   "date": "Tue, 15 Dec 2026 14:26:29 +0000",
+   "ts": 1797344789000
+  },
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "राहत नपाएको गुनासोपछि प्राधिकरणको एक्सन : बाढीपीडितलाई तत्काल रकम दिन निर्देशन",
+   "link": "https://www.ratopati.com/story/611977/neas-action-after-complaints-of-lack-of-relief-instructions-to-immediately-provide-funds-to-flood-victims",
+   "date": "Tue, 15 Dec 2026 14:13:55 +0000",
+   "ts": 1797344035000
+  },
+  {
+   "source": "अनलाइनखबर",
+   "sourceId": "onlinekhabar",
+   "site": "https://www.onlinekhabar.com",
+   "title": "चितवन फुटबल क्लबले सार्वजनिक गर्‍यो नयाँ लोगो",
+   "link": "https://www.onlinekhabar.com/2026/12/2077831/chitwan-football-club-unveils-new-logo",
+   "date": "Tue, 15 Dec 2026 11:48:12 +0000",
+   "ts": 1797335292000
+  },
+  {
+   "source": "Khabarhub (English)",
+   "sourceId": "khabarhub",
+   "site": "https://english.khabarhub.com",
+   "title": "Nepali Army helicopter rescues mother and infant in Bajura",
+   "link": "https://english.khabarhub.com/2026/15/579461/",
+   "date": "Tue, 15 Dec 2026 08:44:21 +0000",
+   "ts": 1797324261000
+  },
+  {
+   "source": "The Kathmandu Post",
+   "sourceId": "kathmandupost",
+   "site": "https://kathmandupost.com",
+   "title": "Rescue teams struggle to reach 50 workers trapped in Indian coal mine",
+   "link": "https://kathmandupost.com/world/2026/12/15/rescue-teams-struggle-to-reach-50-workers-trapped-in-indian-coal-mine",
+   "date": "",
+   "ts": 0
+  },
+  {
+   "source": "The Kathmandu Post",
+   "sourceId": "kathmandupost",
+   "site": "https://kathmandupost.com",
+   "title": "Three months after Bhotekoshi floods, families face a winter in makeshift shelters",
+   "link": "https://kathmandupost.com/national/2026/12/15/three-months-after-bhotekoshi-floods-families-face-a-winter-in-makeshift-shelters",
+   "date": "",
+   "ts": 0
   },
   {
    "source": "The Kathmandu Post",
@@ -21,44 +66,6 @@
   }
  ],
  "incidents": [
-  {
-   "id": 97028,
-   "title": "Flood at Alital Rural Municipality-3",
-   "wards": [
-    6587
-   ],
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     80.48616,
-     29.20864
-    ]
-   },
-   "createdOn": "2026-12-14T10:17:03.995402+05:45",
-   "modifiedOn": "2026-12-14T10:17:03.995412+05:45",
-   "titleNe": "सुदुरपश्चिम, डडेल्धुरा, आलिताल-३ मा बाढी",
-   "description": null,
-   "cause": null,
-   "verified": true,
-   "verificationMessage": null,
-   "approved": true,
-   "polygon": null,
-   "incidentOn": "2026-12-13T00:00:00+05:45",
-   "reportedOn": "2026-12-14T10:11:09+05:45",
-   "streetAddress": "",
-   "detail": null,
-   "needFollowup": false,
-   "region": null,
-   "regionId": null,
-   "dataSourceId": 93085,
-   "dataSource": "drr_api",
-   "source": "other",
-   "event": null,
-   "hazard": 11,
-   "loss": 492489,
-   "createdBy": null,
-   "updatedBy": null
-  },
   {
    "id": 97031,
    "title": "Landslide at Konjyosom Rural Municipality-4",
@@ -94,6 +101,44 @@
    "event": null,
    "hazard": 17,
    "loss": 492492,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 97028,
+   "title": "Flood at Alital Rural Municipality-3",
+   "wards": [
+    6587
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     80.48616,
+     29.20864
+    ]
+   },
+   "createdOn": "2026-12-14T10:17:03.995402+05:45",
+   "modifiedOn": "2026-12-14T10:17:03.995412+05:45",
+   "titleNe": "सुदुरपश्चिम, डडेल्धुरा, आलिताल-३ मा बाढी",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2026-12-13T00:00:00+05:45",
+   "reportedOn": "2026-12-14T10:11:09+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 93085,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 11,
+   "loss": 492489,
    "createdBy": null,
    "updatedBy": null
   },
@@ -250,7 +295,163 @@
    "updatedBy": null
   }
  ],
- "rivers": [],
+ "rivers": [
+  {
+   "id": 26884522,
+   "createdOn": "2026-12-15T23:45:10.419523+05:45",
+   "modifiedOn": "2026-12-15T23:45:10.419525+05:45",
+   "title": "Trishuli Khola at Dhunche",
+   "basin": "Narayani",
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.318589,
+     28.098163
+    ]
+   },
+   "waterLevel": 1.89049959183,
+   "image": "http://daq.hydrology.gov.np/images/0a4d86552fd0e57c5ab02555b4dc693f",
+   "dangerLevel": null,
+   "warningLevel": 3.2,
+   "waterLevelOn": "2026-12-15T23:20:00+05:45",
+   "status": "BELOW WARNING LEVEL",
+   "elevation": null,
+   "steady": "STEADY",
+   "description": "HS_manual",
+   "stationSeriesId": 19916,
+   "dataSource": "hydrology.gov.np",
+   "dataSourceId": null,
+   "ward": 1427,
+   "municipality": 29001,
+   "district": 23,
+   "province": 3,
+   "station": 105
+  },
+  {
+   "id": 26884518,
+   "createdOn": "2026-12-15T23:45:10.419366+05:45",
+   "modifiedOn": "2026-12-15T23:45:10.419368+05:45",
+   "title": "Tadi Khola at Rautar",
+   "basin": "Narayani",
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.311554,
+     27.918694
+    ]
+   },
+   "waterLevel": 0.0641002655029,
+   "image": "http://daq.hydrology.gov.np/images/a9820e8ec9d96bd220e9caa29e9f9d74",
+   "dangerLevel": null,
+   "warningLevel": 3.5,
+   "waterLevelOn": "2026-12-15T23:30:00+05:45",
+   "status": "BELOW WARNING LEVEL",
+   "elevation": null,
+   "steady": "STEADY",
+   "description": "Hydrological station with CDCP",
+   "stationSeriesId": 19587,
+   "dataSource": "hydrology.gov.np",
+   "dataSourceId": null,
+   "ward": 3664,
+   "municipality": 28011,
+   "district": 25,
+   "province": 3,
+   "station": 65
+  },
+  {
+   "id": 26884494,
+   "createdOn": "2026-12-15T23:45:10.418417+05:45",
+   "modifiedOn": "2026-12-15T23:45:10.418419+05:45",
+   "title": "Narayani at Devghat",
+   "basin": "Narayani",
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.43,
+     27.71
+    ]
+   },
+   "waterLevel": 3.07899951935,
+   "image": "http://daq.hydrology.gov.np/images/82f9703dad054cae6100809681272696",
+   "dangerLevel": 9,
+   "warningLevel": 7.3,
+   "waterLevelOn": "2026-12-15T23:10:00+05:45",
+   "status": "BELOW WARNING LEVEL",
+   "elevation": null,
+   "steady": "STEADY",
+   "description": "Hydrological station with RLS",
+   "stationSeriesId": 4140,
+   "dataSource": "hydrology.gov.np",
+   "dataSourceId": null,
+   "ward": 3479,
+   "municipality": 76005,
+   "district": 481,
+   "province": 4,
+   "station": 25
+  },
+  {
+   "id": 26884484,
+   "createdOn": "2026-12-15T23:45:10.418014+05:45",
+   "modifiedOn": "2026-12-15T23:45:10.418016+05:45",
+   "title": "Manahari Khola at Manahari",
+   "basin": "Narayani",
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.827716,
+     27.548673
+    ]
+   },
+   "waterLevel": 0.71399974823,
+   "image": "http://daq.hydrology.gov.np/images/dda94e5a1fe05535b24b7907976c7efe",
+   "dangerLevel": null,
+   "warningLevel": 4.3,
+   "waterLevelOn": "2026-12-15T23:30:00+05:45",
+   "status": "BELOW WARNING LEVEL",
+   "elevation": 305,
+   "steady": "STEADY",
+   "description": "HS_manual",
+   "stationSeriesId": 21323,
+   "dataSource": "hydrology.gov.np",
+   "dataSourceId": null,
+   "ward": 2378,
+   "municipality": 31009,
+   "district": 31,
+   "province": 3,
+   "station": 116
+  },
+  {
+   "id": 26884479,
+   "createdOn": "2026-12-15T23:45:10.417813+05:45",
+   "modifiedOn": "2026-12-15T23:45:10.417815+05:45",
+   "title": "Lothar Khola at Lothar",
+   "basin": "Narayani",
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.7361,
+     27.5877
+    ]
+   },
+   "waterLevel": 1.2530002594,
+   "image": "http://daq.hydrology.gov.np/images/93f6c4e346f0c03f64410c51ac9f71a0",
+   "dangerLevel": 7,
+   "warningLevel": 6.5,
+   "waterLevelOn": "2026-12-15T23:20:00+05:45",
+   "status": "BELOW WARNING LEVEL",
+   "elevation": 207,
+   "steady": "STEADY",
+   "description": "Hydrological station with RLS",
+   "stationSeriesId": 1318,
+   "dataSource": "hydrology.gov.np",
+   "dataSourceId": null,
+   "ward": 2397,
+   "municipality": 31008,
+   "district": 31,
+   "province": 3,
+   "station": 16
+  }
+ ],
  "alerts": [
   {
    "id": 46481,
@@ -4693,12 +4894,12 @@
   {
    "source": "रातोपाटी",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "source": "अनलाइनखबर",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "source": "नागरिक",
@@ -4713,12 +4914,12 @@
   {
    "source": "Khabarhub (English)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "source": "The Kathmandu Post",
    "ok": true,
-   "count": 1
+   "count": 3
   },
   {
    "source": "incidents",
@@ -4728,7 +4929,7 @@
   {
    "source": "rivers",
    "ok": true,
-   "count": 0
+   "count": 5
   },
   {
    "source": "alerts",
