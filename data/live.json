@@ -1,73 +1,26 @@
 {
- "generatedAt": "2026-12-14T05:57:26.312Z",
+ "generatedAt": "2026-12-15T00:07:13.282Z",
  "news": [
   {
    "source": "अनलाइनखबर",
    "sourceId": "onlinekhabar",
    "site": "https://www.onlinekhabar.com",
-   "title": "डढेलो निगरानी र विपद् उद्धारका लागि एथेन्समा चिनियाँ रोबोट कुकुर परिचालन",
-   "link": "https://www.onlinekhabar.com/2026/12/2076797/chinese-robot-dogs-deployed-in-athens-for-fire-monitoring-and-disaster-relief",
-   "date": "Mon, 14 Dec 2026 04:49:23 +0000",
-   "ts": 1797223763000
+   "title": "कक्षाकोठाबाटै हराएका बालकको खोजीमा प्रहरीको विशेष अभियान",
+   "link": "https://www.onlinekhabar.com/2026/12/2077250/police-launch-special-operation-to-search-for-missing-child-from-classroom",
+   "date": "Mon, 14 Dec 2026 13:25:06 +0000",
+   "ts": 1797254706000
   },
   {
-   "source": "रातोपाटी",
-   "sourceId": "ratopati",
-   "site": "https://www.ratopati.com",
-   "title": "सप्तरीमा भोटेकोसी बाढीको पीडा : ५१ जना बेपत्ता, सहाराविहीन बने बालबालिका",
-   "link": "https://www.ratopati.com/story/611630/bhotekoshi-flood-pain-in-saptari-51-people-missing-children-left-helpless",
-   "date": "Mon, 14 Dec 2026 04:44:13 +0000",
-   "ts": 1797223453000
-  },
-  {
-   "source": "अनलाइनखबर",
-   "sourceId": "onlinekhabar",
-   "site": "https://www.onlinekhabar.com",
-   "title": "झगडापछि बेपत्ता भएका लोकेन्द्रको शव भेरी नदीमा फेला, सात जना पक्राउ",
-   "link": "https://www.onlinekhabar.com/2026/12/2076670/body-of-lokendra-who-went-missing-after-a-fight-found-in-bheri-river-seven-people-arrested",
-   "date": "Mon, 14 Dec 2026 00:39:14 +0000",
-   "ts": 1797208754000
+   "source": "The Kathmandu Post",
+   "sourceId": "kathmandupost",
+   "site": "https://kathmandupost.com",
+   "title": "Rescue teams race to reach 50 miners feared trapped after coal mine explosion in eastern India",
+   "link": "https://kathmandupost.com/world/2026/12/14/rescue-teams-race-to-reach-50-miners-feared-trapped-after-coal-mine-explosion-in-eastern-india",
+   "date": "",
+   "ts": 0
   }
  ],
  "incidents": [
-  {
-   "id": 97031,
-   "title": "Landslide at Konjyosom Rural Municipality-4",
-   "wards": [
-    2010
-   ],
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     85.33968,
-     27.54796
-    ]
-   },
-   "createdOn": "2026-12-14T10:17:04.121077+05:45",
-   "modifiedOn": "2026-12-14T10:17:04.121085+05:45",
-   "titleNe": "बाग्मती, ललितपुर, कोन्ज्योसोम-४ मा पहिरो",
-   "description": null,
-   "cause": null,
-   "verified": true,
-   "verificationMessage": null,
-   "approved": true,
-   "polygon": null,
-   "incidentOn": "2026-12-13T00:00:00+05:45",
-   "reportedOn": "2026-12-14T10:01:19+05:45",
-   "streetAddress": "",
-   "detail": null,
-   "needFollowup": false,
-   "region": null,
-   "regionId": null,
-   "dataSourceId": 93082,
-   "dataSource": "drr_api",
-   "source": "other",
-   "event": null,
-   "hazard": 17,
-   "loss": 492492,
-   "createdBy": null,
-   "updatedBy": null
-  },
   {
    "id": 97028,
    "title": "Flood at Alital Rural Municipality-3",
@@ -103,6 +56,44 @@
    "event": null,
    "hazard": 11,
    "loss": 492489,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 97031,
+   "title": "Landslide at Konjyosom Rural Municipality-4",
+   "wards": [
+    2010
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.33968,
+     27.54796
+    ]
+   },
+   "createdOn": "2026-12-14T10:17:04.121077+05:45",
+   "modifiedOn": "2026-12-14T10:17:04.121085+05:45",
+   "titleNe": "बाग्मती, ललितपुर, कोन्ज्योसोम-४ मा पहिरो",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2026-12-13T00:00:00+05:45",
+   "reportedOn": "2026-12-14T10:01:19+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 93082,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 17,
+   "loss": 492492,
    "createdBy": null,
    "updatedBy": null
   },
@@ -255,44 +246,6 @@
    "event": null,
    "hazard": 17,
    "loss": 491615,
-   "createdBy": null,
-   "updatedBy": null
-  },
-  {
-   "id": 96636,
-   "title": "Landslide at Gokulganga Rural Municipality-4",
-   "wards": [
-    5141
-   ],
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     86.18811,
-     27.53685
-    ]
-   },
-   "createdOn": "2026-11-24T11:17:04.378059+05:45",
-   "modifiedOn": "2026-11-24T11:17:04.378067+05:45",
-   "titleNe": "बाग्मती, रामेछाप, गोकुलगङ्गा-४ मा पहिरो",
-   "description": null,
-   "cause": null,
-   "verified": true,
-   "verificationMessage": null,
-   "approved": true,
-   "polygon": null,
-   "incidentOn": "2026-11-23T00:00:00+05:45",
-   "reportedOn": "2026-11-24T11:08:46+05:45",
-   "streetAddress": "",
-   "detail": null,
-   "needFollowup": false,
-   "region": null,
-   "regionId": null,
-   "dataSourceId": 92682,
-   "dataSource": "drr_api",
-   "source": "other",
-   "event": null,
-   "hazard": 17,
-   "loss": 491606,
    "createdBy": null,
    "updatedBy": null
   }
@@ -4740,12 +4693,12 @@
   {
    "source": "रातोपाटी",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "source": "अनलाइनखबर",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "source": "नागरिक",
@@ -4765,12 +4718,12 @@
   {
    "source": "The Kathmandu Post",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "source": "incidents",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "source": "rivers",
