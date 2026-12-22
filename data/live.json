@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-22T15:35:06.705Z",
+ "generatedAt": "2026-12-22T21:00:31.619Z",
  "news": [
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "भोटेकोशी बाढीपीडितलाई रसुवामा १३ करोड २९ लाखभन्दा बढी राहत वितरण",
+   "link": "https://www.ratopati.com/story/613574/over-rs-1329-million-in-relief-distributed-to-bhotekoshi-flood-victims-in-rasuwa",
+   "date": "Tue, 22 Dec 2026 17:08:54 +0000",
+   "ts": 1797959334000
+  },
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "कर्णालीमा मङ्सिरमा ५६ बालबालिका हराए, ११ अझै बेपत्ता",
+   "link": "https://www.ratopati.com/story/613571/56-children-went-missing-in-karnali-in-november-11-still-missing",
+   "date": "Tue, 22 Dec 2026 16:56:09 +0000",
+   "ts": 1797958569000
+  },
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "रसुवा–भोटेकोशी बाढीपछिको पुनर्लाभकार्य सुदृढ बनाउन छलफल",
+   "link": "https://www.ratopati.com/story/613564/discussions-to-strengthen-recovery-efforts-after-the-rasuwa-bhotekoshi-floods",
+   "date": "Tue, 22 Dec 2026 16:11:06 +0000",
+   "ts": 1797955866000
+  },
+  {
+   "source": "अनलाइनखबर",
+   "sourceId": "onlinekhabar",
+   "site": "https://www.onlinekhabar.com",
+   "title": "रसुवा प्रशासनले भन्यो– बाढीपीडितलाई १३ करोड राहत वितरण भइसक्यो",
+   "link": "https://www.onlinekhabar.com/2026/12/2082572/rasuwa-administration-says-rs-130-million-in-relief-has-been-distributed-to-flood-victims",
+   "date": "Tue, 22 Dec 2026 15:38:07 +0000",
+   "ts": 1797953887000
+  },
   {
    "source": "अनलाइनखबर",
    "sourceId": "onlinekhabar",
@@ -11,15 +47,6 @@
    "ts": 1797953487000
   },
   {
-   "source": "रातोपाटी",
-   "sourceId": "ratopati",
-   "site": "https://www.ratopati.com",
-   "title": "भोटेकोशी बाढीपीडितको स्थायी पुनर्स्थापनाका लागि ३ हजार २७९ रोपनी जग्गा पहिचान",
-   "link": "https://www.ratopati.com/story/613541/3279-ropanis-of-land-identified-for-permanent-rehabilitation-of-bhotekoshi-flood-victims",
-   "date": "Tue, 22 Dec 2026 14:24:00 +0000",
-   "ts": 1797949440000
-  },
-  {
    "source": "अनलाइनखबर",
    "sourceId": "onlinekhabar",
    "site": "https://www.onlinekhabar.com",
@@ -27,15 +54,6 @@
    "link": "https://www.onlinekhabar.com/2026/12/2082512/if-we-do-not-pay-attention-to-disaster-preparedness-there-is-a-risk-that-the-pace-of-development-will-stop-chief-minister-karki",
    "date": "Tue, 22 Dec 2026 13:54:31 +0000",
    "ts": 1797947671000
-  },
-  {
-   "source": "अनलाइनखबर",
-   "sourceId": "onlinekhabar",
-   "site": "https://www.onlinekhabar.com",
-   "title": "भोटेकोशी बाढी प्रभावितलाई स्थायी बसोबासका लागि जग्गा व्यवस्थापन गर्ने सरकारको निर्णय",
-   "link": "https://www.onlinekhabar.com/2026/12/2082403/government-decides-to-manage-land-for-permanent-settlement-of-bhotekoshi-flood-victims",
-   "date": "Tue, 22 Dec 2026 11:48:47 +0000",
-   "ts": 1797940127000
   },
   {
    "source": "The Kathmandu Post",
@@ -65,201 +83,243 @@
    "ts": 0
   }
  ],
- "incidents": [],
- "rivers": [
+ "incidents": [
   {
-   "id": 26981183,
-   "createdOn": "2026-12-22T21:15:11.236014+05:45",
-   "modifiedOn": "2026-12-22T21:15:11.236016+05:45",
-   "title": "Trishuli River at Kali Khola",
-   "basin": "Narayani",
+   "id": 97179,
+   "title": "Landslide at Suryagadhi Rural Municipality-4",
+   "wards": [
+    3655
+   ],
    "point": {
     "type": "Point",
     "coordinates": [
-     84.546,
-     27.833
+     85.24446,
+     27.92448
     ]
    },
-   "waterLevel": 2.32999992371,
-   "image": "http://daq.hydrology.gov.np/images/364ef9a4cae0f2a57b48d88b42f579ff",
-   "dangerLevel": 12.1,
-   "warningLevel": 10.8,
-   "waterLevelOn": "2026-12-22T21:10:00+05:45",
-   "status": "BELOW WARNING LEVEL",
-   "elevation": 250,
-   "steady": "STEADY",
-   "description": "MHS",
-   "stationSeriesId": 19583,
-   "dataSource": "hydrology.gov.np",
-   "dataSourceId": null,
-   "ward": 2452,
-   "municipality": 38001,
-   "district": 43,
-   "province": 4,
-   "station": 67
+   "createdOn": "2026-12-22T07:45:05.870769+05:45",
+   "modifiedOn": "2026-12-22T07:45:05.870793+05:45",
+   "titleNe": "बाग्मती, नुवाकोट, सूर्यगढी-४ मा पहिरो",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2026-12-22T00:00:00+05:45",
+   "reportedOn": "2026-12-22T07:38:22+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 93238,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 17,
+   "loss": 492797,
+   "createdBy": null,
+   "updatedBy": null
   },
   {
-   "id": 26981175,
-   "createdOn": "2026-12-22T21:15:11.235675+05:45",
-   "modifiedOn": "2026-12-22T21:15:11.235678+05:45",
-   "title": "Tadi Khola at Rautar",
-   "basin": "Narayani",
+   "id": 97031,
+   "title": "Landslide at Konjyosom Rural Municipality-4",
+   "wards": [
+    2010
+   ],
    "point": {
     "type": "Point",
     "coordinates": [
-     85.311554,
-     27.918694
+     85.33968,
+     27.54796
     ]
    },
-   "waterLevel": 0.0199003219604,
-   "image": "http://daq.hydrology.gov.np/images/a9820e8ec9d96bd220e9caa29e9f9d74",
-   "dangerLevel": null,
-   "warningLevel": 3.5,
-   "waterLevelOn": "2026-12-22T21:10:00+05:45",
-   "status": "BELOW WARNING LEVEL",
-   "elevation": null,
-   "steady": "STEADY",
-   "description": "Hydrological station with CDCP",
-   "stationSeriesId": 19587,
-   "dataSource": "hydrology.gov.np",
-   "dataSourceId": null,
-   "ward": 3664,
-   "municipality": 28011,
-   "district": 25,
-   "province": 3,
-   "station": 65
+   "createdOn": "2026-12-14T10:17:04.121077+05:45",
+   "modifiedOn": "2026-12-14T10:17:04.121085+05:45",
+   "titleNe": "बाग्मती, ललितपुर, कोन्ज्योसोम-४ मा पहिरो",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2026-12-13T00:00:00+05:45",
+   "reportedOn": "2026-12-14T10:01:19+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 93082,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 17,
+   "loss": 492492,
+   "createdBy": null,
+   "updatedBy": null
   },
   {
-   "id": 26981149,
-   "createdOn": "2026-12-22T21:15:11.234611+05:45",
-   "modifiedOn": "2026-12-22T21:15:11.234613+05:45",
-   "title": "Narayani at Devghat",
-   "basin": "Narayani",
+   "id": 97028,
+   "title": "Flood at Alital Rural Municipality-3",
+   "wards": [
+    6587
+   ],
    "point": {
     "type": "Point",
     "coordinates": [
-     84.43,
-     27.71
+     80.48616,
+     29.20864
     ]
    },
-   "waterLevel": 2.85299968719,
-   "image": "http://daq.hydrology.gov.np/images/82f9703dad054cae6100809681272696",
-   "dangerLevel": 9,
-   "warningLevel": 7.3,
-   "waterLevelOn": "2026-12-22T20:40:00+05:45",
-   "status": "BELOW WARNING LEVEL",
-   "elevation": null,
-   "steady": "STEADY",
-   "description": "Hydrological station with RLS",
-   "stationSeriesId": 4140,
-   "dataSource": "hydrology.gov.np",
-   "dataSourceId": null,
-   "ward": 3479,
-   "municipality": 76005,
-   "district": 481,
-   "province": 4,
-   "station": 25
+   "createdOn": "2026-12-14T10:17:03.995402+05:45",
+   "modifiedOn": "2026-12-14T10:17:03.995412+05:45",
+   "titleNe": "सुदुरपश्चिम, डडेल्धुरा, आलिताल-३ मा बाढी",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2026-12-13T00:00:00+05:45",
+   "reportedOn": "2026-12-14T10:11:09+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 93085,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 11,
+   "loss": 492489,
+   "createdBy": null,
+   "updatedBy": null
   },
   {
-   "id": 26981140,
-   "createdOn": "2026-12-22T21:15:11.234234+05:45",
-   "modifiedOn": "2026-12-22T21:15:11.234236+05:45",
-   "title": "Manahari Khola at Manahari",
-   "basin": "Narayani",
+   "id": 97000,
+   "title": "Landslide at Barahtal Rural Municipality-8",
+   "wards": [
+    2620
+   ],
    "point": {
     "type": "Point",
     "coordinates": [
-     84.827716,
-     27.548673
+     81.50876,
+     28.65047
     ]
    },
-   "waterLevel": 0.694999694824,
-   "image": "http://daq.hydrology.gov.np/images/dda94e5a1fe05535b24b7907976c7efe",
-   "dangerLevel": null,
-   "warningLevel": 4.3,
-   "waterLevelOn": "2026-12-22T21:10:00+05:45",
-   "status": "BELOW WARNING LEVEL",
-   "elevation": 305,
-   "steady": "STEADY",
-   "description": "HS_manual",
-   "stationSeriesId": 21323,
-   "dataSource": "hydrology.gov.np",
-   "dataSourceId": null,
-   "ward": 2378,
-   "municipality": 31009,
-   "district": 31,
-   "province": 3,
-   "station": 116
+   "createdOn": "2026-12-13T10:01:04.406538+05:45",
+   "modifiedOn": "2026-12-13T10:01:04.406550+05:45",
+   "titleNe": "कर्णाली, सुर्खेत, बराहताल-८ मा पहिरो",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2026-12-12T00:00:00+05:45",
+   "reportedOn": "2026-12-13T09:43:22+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 93065,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 17,
+   "loss": 492461,
+   "createdBy": null,
+   "updatedBy": null
   },
   {
-   "id": 26981132,
-   "createdOn": "2026-12-22T21:15:11.233896+05:45",
-   "modifiedOn": "2026-12-22T21:15:11.233899+05:45",
-   "title": "Lothar Khola at Lothar",
-   "basin": "Narayani",
+   "id": 96901,
+   "title": "Landslide at Mathagadhi Rural Municipality-1",
+   "wards": [
+    5692
+   ],
    "point": {
     "type": "Point",
     "coordinates": [
-     84.7361,
-     27.5877
+     83.63419,
+     27.82173
     ]
    },
-   "waterLevel": 1.25,
-   "image": "http://daq.hydrology.gov.np/images/93f6c4e346f0c03f64410c51ac9f71a0",
-   "dangerLevel": 7,
-   "warningLevel": 6.5,
-   "waterLevelOn": "2026-12-22T21:00:00+05:45",
-   "status": "BELOW WARNING LEVEL",
-   "elevation": 207,
-   "steady": "STEADY",
-   "description": "Hydrological station with RLS",
-   "stationSeriesId": 1318,
-   "dataSource": "hydrology.gov.np",
-   "dataSourceId": null,
-   "ward": 2397,
-   "municipality": 31008,
-   "district": 31,
-   "province": 3,
-   "station": 16
+   "createdOn": "2026-12-07T10:01:04.472075+05:45",
+   "modifiedOn": "2026-12-07T10:01:04.472084+05:45",
+   "titleNe": "लुम्बिनी, पाल्पा, माथागढी-१ मा पहिरो",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2026-12-06T00:00:00+05:45",
+   "reportedOn": "2026-12-07T09:48:55+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 92949,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 17,
+   "loss": 492362,
+   "createdBy": null,
+   "updatedBy": null
   },
   {
-   "id": 26981046,
-   "createdOn": "2026-12-22T21:05:20.556590+05:45",
-   "modifiedOn": "2026-12-22T21:05:20.556592+05:45",
-   "title": "Tadi at Belkot",
-   "basin": "Narayani",
+   "id": 96850,
+   "title": "Landslide at Mathagadhi Rural Municipality-1",
+   "wards": [
+    5692
+   ],
    "point": {
     "type": "Point",
     "coordinates": [
-     85.134943,
-     27.860094
+     83.63419,
+     27.82173
     ]
    },
-   "waterLevel": 1.32499980927,
-   "image": "http://daq.hydrology.gov.np/images/325da877378a7511354dba39e151ea7c",
-   "dangerLevel": 5.5,
-   "warningLevel": 4.5,
-   "waterLevelOn": "2026-12-22T20:50:00+05:45",
-   "status": "BELOW WARNING LEVEL",
-   "elevation": null,
-   "steady": "STEADY",
-   "description": "Hydrological & Discharge Measurement Station",
-   "stationSeriesId": 1082,
-   "dataSource": "hydrology.gov.np",
-   "dataSourceId": null,
-   "ward": 3702,
-   "municipality": 28001,
-   "district": 25,
-   "province": 3,
-   "station": 135
+   "createdOn": "2026-12-04T09:45:05.756538+05:45",
+   "modifiedOn": "2026-12-04T09:45:05.756551+05:45",
+   "titleNe": "लुम्बिनी, पाल्पा, माथागढी-१ मा पहिरो",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2026-12-03T00:00:00+05:45",
+   "reportedOn": "2026-12-04T09:34:29+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 92898,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 17,
+   "loss": 492311,
+   "createdBy": null,
+   "updatedBy": null
   }
  ],
+ "rivers": [],
  "alerts": [],
  "health": [
   {
    "source": "रातोपाटी",
    "ok": true,
-   "count": 1
+   "count": 3
   },
   {
    "source": "अनलाइनखबर",
@@ -288,13 +348,13 @@
   },
   {
    "source": "incidents",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 6
   },
   {
    "source": "rivers",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "count": 0
   },
   {
    "source": "alerts",
