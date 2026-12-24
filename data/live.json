@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-24T14:12:23.693Z",
+ "generatedAt": "2026-12-24T19:59:03.014Z",
  "news": [
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "वैशाखयता ८ हजार ७४५ विपद्का घटना, ४२६ जनाको मृत्यु",
+   "link": "https://www.ratopati.com/story/614034/8745-disaster-incidents-since-baisakhi-426-deaths",
+   "date": "Thu, 24 Dec 2026 15:32:36 +0000",
+   "ts": 1798126356000
+  },
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "भोटेकोशी बाढीपीडितको पुनर्स्थापनामा सहभागितामूलक अभ्यास",
+   "link": "https://www.ratopati.com/story/614029/participatory-practice-in-the-rehabilitation-of-bhotekoshi-flood-victims",
+   "date": "Thu, 24 Dec 2026 15:02:56 +0000",
+   "ts": 1798124576000
+  },
   {
    "source": "अनलाइनखबर",
    "sourceId": "onlinekhabar",
@@ -9,51 +27,6 @@
    "link": "https://www.onlinekhabar.com/2026/12/2084045/two-indians-missing-after-oil-tanker-attacked-off-oman-coast",
    "date": "Thu, 24 Dec 2026 13:40:43 +0000",
    "ts": 1798119643000
-  },
-  {
-   "source": "रातोपाटी",
-   "sourceId": "ratopati",
-   "site": "https://www.ratopati.com",
-   "title": "विपद् प्रभावितलाई रेडक्रस सोसाइटीको नगद राहत वितरण",
-   "link": "https://www.ratopati.com/story/614010/red-cross-society-distributes-cash-relief-to-disaster-victims",
-   "date": "Thu, 24 Dec 2026 12:33:30 +0000",
-   "ts": 1798115610000
-  },
-  {
-   "source": "रातोपाटी",
-   "sourceId": "ratopati",
-   "site": "https://www.ratopati.com",
-   "title": "भोटेकोशी बाढी : दुई मृतकको चार महिनापछि अन्त्येष्टि (तस्बिरहरू)",
-   "link": "https://www.ratopati.com/story/614002/bhotekoshi-flood-funeral-of-two-deceased-after-four-months-photos",
-   "date": "Thu, 24 Dec 2026 12:13:12 +0000",
-   "ts": 1798114392000
-  },
-  {
-   "source": "रातोपाटी",
-   "sourceId": "ratopati",
-   "site": "https://www.ratopati.com",
-   "title": "खरखरे भिरको पहिरो रोकथाम कार्य पुन: अघि बढ्यो",
-   "link": "https://www.ratopati.com/story/613995/landslide-prevention-work-on-kharkhare-bhir-resumes",
-   "date": "Thu, 24 Dec 2026 12:00:57 +0000",
-   "ts": 1798113657000
-  },
-  {
-   "source": "अनलाइनखबर",
-   "sourceId": "onlinekhabar",
-   "site": "https://www.onlinekhabar.com",
-   "title": "सरकारले मुलुकलाई दुर्घटनातर्फ लगिरहेको छ : गगन थापा",
-   "link": "https://www.onlinekhabar.com/2026/12/2083915/government-is-leading-the-country-towards-disaster-gagan-thapa",
-   "date": "Thu, 24 Dec 2026 11:48:33 +0000",
-   "ts": 1798112913000
-  },
-  {
-   "source": "अनलाइनखबर",
-   "sourceId": "onlinekhabar",
-   "site": "https://www.onlinekhabar.com",
-   "title": "विपद् प्रभावितलाई राहत वितरण गर्दा एउटै मापदण्ड लागू हुनुपर्छ : सांसद कँडेल",
-   "link": "https://www.onlinekhabar.com/2026/12/2083798/same-criteria-should-be-applied-while-distributing-relief-to-disaster-victims-mp-kandel",
-   "date": "Thu, 24 Dec 2026 10:06:10 +0000",
-   "ts": 1798106770000
   },
   {
    "source": "Khabarhub (English)",
@@ -333,71 +306,40 @@
  ],
  "rivers": [
   {
-   "id": 27014438,
-   "createdOn": "2026-12-24T19:55:09.800574+05:45",
-   "modifiedOn": "2026-12-24T19:55:09.800575+05:45",
-   "title": "Trishuli River at Kali Khola",
+   "id": 27018364,
+   "createdOn": "2026-12-25T01:35:09.060937+05:45",
+   "modifiedOn": "2026-12-25T01:35:09.060939+05:45",
+   "title": "Tadi at Belkot",
    "basin": "Narayani",
    "point": {
     "type": "Point",
     "coordinates": [
-     84.546,
-     27.833
+     85.134943,
+     27.860094
     ]
    },
-   "waterLevel": 2.32499885559,
-   "image": "http://daq.hydrology.gov.np/images/364ef9a4cae0f2a57b48d88b42f579ff",
-   "dangerLevel": 12.1,
-   "warningLevel": 10.8,
-   "waterLevelOn": "2026-12-24T19:50:00+05:45",
-   "status": "BELOW WARNING LEVEL",
-   "elevation": 250,
-   "steady": "STEADY",
-   "description": "MHS",
-   "stationSeriesId": 19583,
-   "dataSource": "hydrology.gov.np",
-   "dataSourceId": null,
-   "ward": 2452,
-   "municipality": 38001,
-   "district": 43,
-   "province": 4,
-   "station": 67
-  },
-  {
-   "id": 27014430,
-   "createdOn": "2026-12-24T19:55:09.800128+05:45",
-   "modifiedOn": "2026-12-24T19:55:09.800130+05:45",
-   "title": "Tadi Khola at Rautar",
-   "basin": "Narayani",
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     85.311554,
-     27.918694
-    ]
-   },
-   "waterLevel": 0.0291004180908,
-   "image": "http://daq.hydrology.gov.np/images/a9820e8ec9d96bd220e9caa29e9f9d74",
-   "dangerLevel": null,
-   "warningLevel": 3.5,
-   "waterLevelOn": "2026-12-24T19:50:00+05:45",
+   "waterLevel": 1.32199954987,
+   "image": "http://daq.hydrology.gov.np/images/325da877378a7511354dba39e151ea7c",
+   "dangerLevel": 5.5,
+   "warningLevel": 4.5,
+   "waterLevelOn": "2026-12-25T01:20:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
-   "description": "Hydrological station with CDCP",
-   "stationSeriesId": 19587,
+   "description": "Hydrological & Discharge Measurement Station",
+   "stationSeriesId": 1082,
    "dataSource": "hydrology.gov.np",
    "dataSourceId": null,
-   "ward": 3664,
-   "municipality": 28011,
+   "ward": 3702,
+   "municipality": 28001,
    "district": 25,
    "province": 3,
-   "station": 65
+   "station": 135
   },
   {
-   "id": 27014403,
-   "createdOn": "2026-12-24T19:55:09.799071+05:45",
-   "modifiedOn": "2026-12-24T19:55:09.799073+05:45",
+   "id": 27018357,
+   "createdOn": "2026-12-25T01:35:09.060598+05:45",
+   "modifiedOn": "2026-12-25T01:35:09.060600+05:45",
    "title": "Narayani at Devghat",
    "basin": "Narayani",
    "point": {
@@ -407,11 +349,11 @@
      27.71
     ]
    },
-   "waterLevel": 2.79199981689,
+   "waterLevel": 3.09200000763,
    "image": "http://daq.hydrology.gov.np/images/82f9703dad054cae6100809681272696",
    "dangerLevel": 9,
    "warningLevel": 7.3,
-   "waterLevelOn": "2026-12-24T19:30:00+05:45",
+   "waterLevelOn": "2026-12-25T01:00:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
@@ -426,40 +368,9 @@
    "station": 25
   },
   {
-   "id": 27014392,
-   "createdOn": "2026-12-24T19:55:09.798615+05:45",
-   "modifiedOn": "2026-12-24T19:55:09.798617+05:45",
-   "title": "Manahari Khola at Manahari",
-   "basin": "Narayani",
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     84.827716,
-     27.548673
-    ]
-   },
-   "waterLevel": 0.694999694824,
-   "image": "http://daq.hydrology.gov.np/images/dda94e5a1fe05535b24b7907976c7efe",
-   "dangerLevel": null,
-   "warningLevel": 4.3,
-   "waterLevelOn": "2026-12-24T19:50:00+05:45",
-   "status": "BELOW WARNING LEVEL",
-   "elevation": 305,
-   "steady": "STEADY",
-   "description": "HS_manual",
-   "stationSeriesId": 21323,
-   "dataSource": "hydrology.gov.np",
-   "dataSourceId": null,
-   "ward": 2378,
-   "municipality": 31009,
-   "district": 31,
-   "province": 3,
-   "station": 116
-  },
-  {
-   "id": 27014384,
-   "createdOn": "2026-12-24T19:55:09.798308+05:45",
-   "modifiedOn": "2026-12-24T19:55:09.798310+05:45",
+   "id": 27018347,
+   "createdOn": "2026-12-25T01:35:09.060191+05:45",
+   "modifiedOn": "2026-12-25T01:35:09.060193+05:45",
    "title": "Lothar Khola at Lothar",
    "basin": "Narayani",
    "point": {
@@ -469,11 +380,11 @@
      27.5877
     ]
    },
-   "waterLevel": 1.24700021744,
+   "waterLevel": 1.24900007248,
    "image": "http://daq.hydrology.gov.np/images/93f6c4e346f0c03f64410c51ac9f71a0",
    "dangerLevel": 7,
    "warningLevel": 6.5,
-   "waterLevelOn": "2026-12-24T19:40:00+05:45",
+   "waterLevelOn": "2026-12-25T01:20:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 207,
    "steady": "STEADY",
@@ -488,38 +399,211 @@
    "station": 16
   },
   {
-   "id": 27014303,
-   "createdOn": "2026-12-24T19:45:10.853963+05:45",
-   "modifiedOn": "2026-12-24T19:45:10.853965+05:45",
-   "title": "Tadi at Belkot",
+   "id": 27018291,
+   "createdOn": "2026-12-25T01:25:12.600220+05:45",
+   "modifiedOn": "2026-12-25T01:25:12.600222+05:45",
+   "title": "Trishuli River at Kali Khola",
    "basin": "Narayani",
    "point": {
     "type": "Point",
     "coordinates": [
-     85.134943,
-     27.860094
+     84.546,
+     27.833
     ]
    },
-   "waterLevel": 1.30000019073,
-   "image": "http://daq.hydrology.gov.np/images/325da877378a7511354dba39e151ea7c",
-   "dangerLevel": 5.5,
-   "warningLevel": 4.5,
-   "waterLevelOn": "2026-12-24T19:30:00+05:45",
+   "waterLevel": 2.07799911499,
+   "image": "http://daq.hydrology.gov.np/images/364ef9a4cae0f2a57b48d88b42f579ff",
+   "dangerLevel": 12.1,
+   "warningLevel": 10.8,
+   "waterLevelOn": "2026-12-25T01:20:00+05:45",
+   "status": "BELOW WARNING LEVEL",
+   "elevation": 250,
+   "steady": "FALLING",
+   "description": "MHS",
+   "stationSeriesId": 19583,
+   "dataSource": "hydrology.gov.np",
+   "dataSourceId": null,
+   "ward": 2452,
+   "municipality": 38001,
+   "district": 43,
+   "province": 4,
+   "station": 67
+  },
+  {
+   "id": 27018281,
+   "createdOn": "2026-12-25T01:25:12.599830+05:45",
+   "modifiedOn": "2026-12-25T01:25:12.599832+05:45",
+   "title": "Tadi Khola at Rautar",
+   "basin": "Narayani",
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.311554,
+     27.918694
+    ]
+   },
+   "waterLevel": 0.0346002578735,
+   "image": "http://daq.hydrology.gov.np/images/a9820e8ec9d96bd220e9caa29e9f9d74",
+   "dangerLevel": null,
+   "warningLevel": 3.5,
+   "waterLevelOn": "2026-12-25T01:20:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
-   "description": "Hydrological & Discharge Measurement Station",
-   "stationSeriesId": 1082,
+   "description": "Hydrological station with CDCP",
+   "stationSeriesId": 19587,
    "dataSource": "hydrology.gov.np",
    "dataSourceId": null,
-   "ward": 3702,
-   "municipality": 28001,
+   "ward": 3664,
+   "municipality": 28011,
    "district": 25,
    "province": 3,
-   "station": 135
+   "station": 65
+  },
+  {
+   "id": 27018245,
+   "createdOn": "2026-12-25T01:25:12.598395+05:45",
+   "modifiedOn": "2026-12-25T01:25:12.598397+05:45",
+   "title": "Manahari Khola at Manahari",
+   "basin": "Narayani",
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.827716,
+     27.548673
+    ]
+   },
+   "waterLevel": 0.693999290466,
+   "image": "http://daq.hydrology.gov.np/images/dda94e5a1fe05535b24b7907976c7efe",
+   "dangerLevel": null,
+   "warningLevel": 4.3,
+   "waterLevelOn": "2026-12-25T01:20:00+05:45",
+   "status": "BELOW WARNING LEVEL",
+   "elevation": 305,
+   "steady": "STEADY",
+   "description": "HS_manual",
+   "stationSeriesId": 21323,
+   "dataSource": "hydrology.gov.np",
+   "dataSourceId": null,
+   "ward": 2378,
+   "municipality": 31009,
+   "district": 31,
+   "province": 3,
+   "station": 116
   }
  ],
  "alerts": [
+  {
+   "id": 46716,
+   "title": "Pollution Alert at Kirtipur-10, Kathmandu",
+   "wards": [
+    3803
+   ],
+   "affectedDemography": {
+    "maleCount": 2621698,
+    "femaleCount": 2547113,
+    "householdCount": 1347866
+   },
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.289313,
+     27.681719
+    ]
+   },
+   "createdOn": "2026-12-24T20:09:05.056424+05:45",
+   "titleNe": "कीर्तिपुर-१०, काठमाण्डौमा वातावरणीय प्रदुषण",
+   "source": "doe",
+   "description": "AQI value is greater than 150",
+   "verified": true,
+   "public": true,
+   "startedOn": "2026-12-24T19:38:00.010000+05:45",
+   "expireOn": null,
+   "polygon": null,
+   "referenceType": "pollution",
+   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"TU Kirtipur\", \"identifier\": \"Tribhuvan University, KTM\", \"date_time\": \"2026-12-25T00:38:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 164.0, \"observation\": [{\"data\": {\"value\": 80.5999984741, \"datetime\": \"2026-12-24T18:53:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 479, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 81.4000015259, \"datetime\": \"2026-12-24T18:53:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 478, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 81.3000030518, \"datetime\": \"2026-12-24T18:53:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 480, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/f2b4b43c70f4a23a388acabdc7e2efc8\\\", \\\"http://pollution.gov.np:8000/images/44ee9a36128c18800cc786090ee806e5\\\", \\\"http://pollution.gov.np:8000/images/c3f3d5188c3c53b4add56b75437d6f1b\\\", \\\"http://pollution.gov.np:8000/images/3017eebae14414a5f57ded27bc6b5d6e\\\"]\", \"point\": \"SRID=4326;POINT (85.289313 27.681719)\", \"elevation\": 1314.0, \"description\": \"Air quality index at TU Kirtipur is 164. An alert is created for pollution in TU Kirtipur\", \"ward\": 3803, \"municipality\": 27007, \"district\": 27, \"province\": 3, \"station\": 23}}",
+   "referenceId": 15,
+   "region": null,
+   "regionId": null,
+   "createdBy": null,
+   "updatedBy": null,
+   "hazard": 37,
+   "event": null
+  },
+  {
+   "id": 46714,
+   "title": "Pollution Alert at Kathmandu-28, Kathmandu",
+   "wards": [
+    3733
+   ],
+   "affectedDemography": {
+    "maleCount": 2746205,
+    "femaleCount": 2669934,
+    "householdCount": 1404611
+   },
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.31541,
+     27.707014
+    ]
+   },
+   "createdOn": "2026-12-24T20:09:04.873996+05:45",
+   "titleNe": "काठमाडौँ-२८, काठमाण्डौमा वातावरणीय प्रदुषण",
+   "source": "doe",
+   "description": "AQI value is greater than 150",
+   "verified": true,
+   "public": true,
+   "startedOn": "2026-12-24T19:47:00.010000+05:45",
+   "expireOn": null,
+   "polygon": null,
+   "referenceType": "pollution",
+   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Ratnapark\", \"identifier\": \"Ratnapark, Kathmandu\", \"date_time\": \"2026-12-25T00:47:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 167.0, \"observation\": [{\"data\": {\"value\": 83.6999969482, \"datetime\": \"2026-12-24T19:02:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 5, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 88.5, \"datetime\": \"2026-12-24T19:02:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 3, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 86.3000030518, \"datetime\": \"2026-12-24T19:02:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 4, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 1, \"name\": \"DOE\", \"description\": \"Sites installed by Department of Environment\"}, {\"id\": 3, \"name\": \"KTM\", \"description\": \"All Stations inside Kathmandu City\"}, {\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/774d2b1637f312536f743aa374172f75\\\", \\\"http://pollution.gov.np:8000/images/2b9a56e67ce457e4717ecddff22d136f\\\", \\\"http://pollution.gov.np:8000/images/f18163ccd2417d84e3d41325fb766737\\\", \\\"http://pollution.gov.np:8000/images/969e54e61ff92b1d260514cbb734d204\\\"]\", \"point\": \"SRID=4326;POINT (85.31541 27.707014)\", \"elevation\": 1317.0, \"description\": \"Air quality index at Ratnapark is 167. An alert is created for pollution in Ratnapark\", \"ward\": 3733, \"municipality\": 27006, \"district\": 27, \"province\": 3, \"station\": 14}}",
+   "referenceId": 3,
+   "region": null,
+   "regionId": null,
+   "createdBy": null,
+   "updatedBy": null,
+   "hazard": 37,
+   "event": null
+  },
+  {
+   "id": 46713,
+   "title": "Pollution Alert at Lalitpur-25, Lalitpur",
+   "wards": [
+    2012
+   ],
+   "affectedDemography": {
+    "maleCount": 2672869,
+    "femaleCount": 2596648,
+    "householdCount": 1370487
+   },
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.302252,
+     27.65311
+    ]
+   },
+   "createdOn": "2026-12-24T20:09:04.331430+05:45",
+   "titleNe": "ललितपुर-२५, ललितपुरमा वातावरणीय प्रदुषण",
+   "source": "doe",
+   "description": "AQI value is greater than 150",
+   "verified": true,
+   "public": true,
+   "startedOn": "2026-12-24T19:43:00.010000+05:45",
+   "expireOn": null,
+   "polygon": null,
+   "referenceType": "pollution",
+   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Bhaisipati\", \"identifier\": \"Bhaisipati, KTM\", \"date_time\": \"2026-12-25T00:43:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 163.0, \"observation\": [{\"data\": {\"value\": 75.6999969482, \"datetime\": \"2026-12-24T18:58:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 524, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 82.5, \"datetime\": \"2026-12-24T18:58:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 523, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 78.6999969482, \"datetime\": \"2026-12-24T18:58:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 525, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 12, \"name\": \"2017\", \"description\": \"Stations installed in 2017\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/88b5464e1e6aaa8c7b02375b7a3fb64d\\\", \\\"http://pollution.gov.np:8000/images/aa6c359576c1c489be0db6bb9800c07e\\\"]\", \"point\": \"SRID=4326;POINT (85.302252 27.65311)\", \"elevation\": 1347.0, \"description\": \"Air quality index at Bhaisipati is 163. An alert is created for pollution in Bhaisipati\", \"ward\": 2012, \"municipality\": 25004, \"district\": 28, \"province\": 3, \"station\": 8}}",
+   "referenceId": 16,
+   "region": null,
+   "regionId": null,
+   "createdBy": null,
+   "updatedBy": null,
+   "hazard": 37,
+   "event": null
+  },
   {
    "id": 46712,
    "title": "Pollution Alert at Lalitpur-10, Lalitpur",
@@ -548,119 +632,8 @@
    "expireOn": null,
    "polygon": null,
    "referenceType": "pollution",
-   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Pulchowk\", \"identifier\": \"PULCHOWK_KTM\", \"date_time\": \"2026-12-24T18:38:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 151.0, \"observation\": [{\"data\": {\"value\": 49.7999992371, \"datetime\": \"2026-12-24T12:53:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 95, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 61.5, \"datetime\": \"2026-12-24T12:53:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 92, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 55.7999992371, \"datetime\": \"2026-12-24T12:53:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 98, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 3, \"name\": \"KTM\", \"description\": \"All Stations inside Kathmandu City\"}, {\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 11, \"name\": \"2016\", \"description\": \"Stations installed in 2016\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/62c164ef06a203bbeaae4eb976b36712\\\", \\\"http://pollution.gov.np:8000/images/3a3bccdd3ddd62c0a45f9bc18d09ff52\\\", \\\"http://pollution.gov.np:8000/images/ccea9badcc371bb592b95199bd4a148a\\\"]\", \"point\": \"SRID=4326;POINT (85.318841 27.682581)\", \"elevation\": 1305.0, \"description\": \"Air quality index at Pulchowk is 151. An alert is created for pollution in Pulchowk\", \"ward\": 1985, \"municipality\": 25004, \"district\": 28, \"province\": 3, \"station\": 27}}",
+   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Pulchowk\", \"identifier\": \"PULCHOWK_KTM\", \"date_time\": \"2026-12-25T00:38:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 174.0, \"observation\": [{\"data\": {\"value\": 94.1999969482, \"datetime\": \"2026-12-24T18:53:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 95, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 110.300003052, \"datetime\": \"2026-12-24T18:53:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 92, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 100.5, \"datetime\": \"2026-12-24T18:53:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 98, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 3, \"name\": \"KTM\", \"description\": \"All Stations inside Kathmandu City\"}, {\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 11, \"name\": \"2016\", \"description\": \"Stations installed in 2016\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/62c164ef06a203bbeaae4eb976b36712\\\", \\\"http://pollution.gov.np:8000/images/3a3bccdd3ddd62c0a45f9bc18d09ff52\\\", \\\"http://pollution.gov.np:8000/images/ccea9badcc371bb592b95199bd4a148a\\\"]\", \"point\": \"SRID=4326;POINT (85.318841 27.682581)\", \"elevation\": 1305.0, \"description\": \"Air quality index at Pulchowk is 174. An alert is created for pollution in Pulchowk\", \"ward\": 1985, \"municipality\": 25004, \"district\": 28, \"province\": 3, \"station\": 27}}",
    "referenceId": 5,
-   "region": null,
-   "regionId": null,
-   "createdBy": null,
-   "updatedBy": null,
-   "hazard": 37,
-   "event": null
-  },
-  {
-   "id": 46711,
-   "title": "Pollution Alert at Rapti-3, Dang",
-   "wards": [
-    4012
-   ],
-   "affectedDemography": {
-    "maleCount": 326776,
-    "femaleCount": 355217,
-    "householdCount": 136679
-   },
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     82.716154,
-     27.845004
-    ]
-   },
-   "createdOn": "2026-12-24T19:09:04.092978+05:45",
-   "titleNe": "राप्ती-३, दाङमा वातावरणीय प्रदुषण",
-   "source": "doe",
-   "description": "AQI value is greater than 150",
-   "verified": true,
-   "public": true,
-   "startedOn": "2026-12-24T18:44:00.010000+05:45",
-   "expireOn": null,
-   "polygon": null,
-   "referenceType": "pollution",
-   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Deukhuri, Dang\", \"identifier\": \"10000150\", \"date_time\": \"2026-12-24T18:44:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 173.0, \"observation\": [{\"data\": {\"value\": 95.0999984741, \"datetime\": \"2026-12-24T12:59:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 2728, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 102.900001526, \"datetime\": \"2026-12-24T12:59:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 2727, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 98.5999984741, \"datetime\": \"2026-12-24T12:59:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 2729, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 14, \"name\": \"Warranty\", \"description\": \"Stations under warranty\"}, {\"id\": 16, \"name\": \"2024\", \"description\": \"Stations Installed in 2024\"}, {\"id\": 17, \"name\": \"LiFePo4\", \"description\": \"Stations with new Lifepo4 setup\"}, {\"id\": 18, \"name\": \"Sim_Recharge\", \"description\": \"Statins where rts needs to recharge\"}], \"images\": \"[]\", \"point\": \"SRID=4326;POINT (82.716154 27.845004)\", \"elevation\": null, \"description\": \"Air quality index at Deukhuri, Dang is 173. An alert is created for pollution in Deukhuri, Dang\", \"ward\": 4012, \"municipality\": 56008, \"district\": 52, \"province\": 5, \"station\": 30}}",
-   "referenceId": 150,
-   "region": null,
-   "regionId": null,
-   "createdBy": null,
-   "updatedBy": null,
-   "hazard": 37,
-   "event": null
-  },
-  {
-   "id": 46710,
-   "title": "Pollution Alert at Ghorahi-2, Dang",
-   "wards": [
-    4020
-   ],
-   "affectedDemography": {
-    "maleCount": 238245,
-    "femaleCount": 271772,
-    "householdCount": 117939
-   },
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     82.5346,
-     27.9914
-    ]
-   },
-   "createdOn": "2026-12-24T19:09:04.036530+05:45",
-   "titleNe": "घोराही-२, दाङमा वातावरणीय प्रदुषण",
-   "source": "doe",
-   "description": "AQI value is greater than 150",
-   "verified": true,
-   "public": true,
-   "startedOn": "2026-12-24T18:45:00.010000+05:45",
-   "expireOn": null,
-   "polygon": null,
-   "referenceType": "pollution",
-   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Dang\", \"identifier\": \"Dang\", \"date_time\": \"2026-12-24T18:45:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 164.0, \"observation\": [{\"data\": {\"value\": 76.1999969482, \"datetime\": \"2026-12-24T13:00:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 714, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 99.1999969482, \"datetime\": \"2026-12-24T13:00:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 713, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 79.8000030518, \"datetime\": \"2026-12-24T13:00:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 716, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 13, \"name\": \"2018\", \"description\": \"Stations installed in 2018\"}, {\"id\": 17, \"name\": \"LiFePo4\", \"description\": \"Stations with new Lifepo4 setup\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/8d6e502d38de048d5dadfc4f3272d5d5\\\"]\", \"point\": \"SRID=4326;POINT (82.5346 27.9914)\", \"elevation\": 684.0, \"description\": \"Air quality index at Dang is 164. An alert is created for pollution in Dang\", \"ward\": 4020, \"municipality\": 56005, \"district\": 52, \"province\": 5, \"station\": 1}}",
-   "referenceId": 19,
-   "region": null,
-   "regionId": null,
-   "createdBy": null,
-   "updatedBy": null,
-   "hazard": 37,
-   "event": null
-  },
-  {
-   "id": 46708,
-   "title": "Pollution Alert at Birendranagar-7, Surkhet",
-   "wards": [
-    2709
-   ],
-   "affectedDemography": {
-    "maleCount": 241110,
-    "femaleCount": 260793,
-    "householdCount": 116492
-   },
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     81.621024,
-     28.602925
-    ]
-   },
-   "createdOn": "2026-12-24T18:09:04.997388+05:45",
-   "titleNe": "वीरेन्द्रनगर-७, सुर्खेतमा वातावरणीय प्रदुषण",
-   "source": "doe",
-   "description": "AQI value is greater than 150",
-   "verified": true,
-   "public": true,
-   "startedOn": "2026-12-24T17:46:00.010000+05:45",
-   "expireOn": null,
-   "polygon": null,
-   "referenceType": "pollution",
-   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Surkhet\", \"identifier\": \"Surkhet\", \"date_time\": \"2026-12-24T18:46:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 161.0, \"observation\": [{\"data\": {\"value\": 70, \"datetime\": \"2026-12-24T13:01:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1574, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 90.4000015259, \"datetime\": \"2026-12-24T13:01:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1573, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 74.8000030518, \"datetime\": \"2026-12-24T13:01:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1575, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 10, \"name\": \"2019\", \"description\": \"Stations installed in 2019\"}, {\"id\": 17, \"name\": \"LiFePo4\", \"description\": \"Stations with new Lifepo4 setup\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/03a4b9469b32484c2ec2187a22871b96\\\"]\", \"point\": \"SRID=4326;POINT (81.621024 28.602925)\", \"elevation\": 729.0, \"description\": \"Air quality index at Surkhet is 161. An alert is created for pollution in Surkhet\", \"ward\": 2709, \"municipality\": 59003, \"district\": 64, \"province\": 6, \"station\": 24}}",
-   "referenceId": 59,
    "region": null,
    "regionId": null,
    "createdBy": null,
@@ -696,45 +669,8 @@
    "expireOn": null,
    "polygon": null,
    "referenceType": "pollution",
-   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Bhaktapur \", \"identifier\": \"Birendra School, KTM\", \"date_time\": \"2026-12-24T17:41:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 151.0, \"observation\": [{\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": 502, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 99.4000015259, \"datetime\": \"2026-12-24T11:56:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 501, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 55.9000015259, \"datetime\": \"2026-12-24T11:56:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 503, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 12, \"name\": \"2017\", \"description\": \"Stations installed in 2017\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/652c3011eaabd797a90995be4461a3b2\\\"]\", \"point\": \"SRID=4326;POINT (85.417528 27.673762)\", \"elevation\": 1327.0, \"description\": \"Air quality index at Bhaktapur  is 151. An alert is created for pollution in Bhaktapur \", \"ward\": 2411, \"municipality\": 26001, \"district\": 29, \"province\": 3, \"station\": 10}}",
+   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Bhaktapur \", \"identifier\": \"Birendra School, KTM\", \"date_time\": \"2026-12-25T00:41:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 167.0, \"observation\": [{\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": 502, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 127.900001526, \"datetime\": \"2026-12-24T18:56:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 501, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 86.6999969482, \"datetime\": \"2026-12-24T18:56:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 503, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 12, \"name\": \"2017\", \"description\": \"Stations installed in 2017\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/652c3011eaabd797a90995be4461a3b2\\\"]\", \"point\": \"SRID=4326;POINT (85.417528 27.673762)\", \"elevation\": 1327.0, \"description\": \"Air quality index at Bhaktapur  is 167. An alert is created for pollution in Bhaktapur \", \"ward\": 2411, \"municipality\": 26001, \"district\": 29, \"province\": 3, \"station\": 10}}",
    "referenceId": 14,
-   "region": null,
-   "regionId": null,
-   "createdBy": null,
-   "updatedBy": null,
-   "hazard": 37,
-   "event": null
-  },
-  {
-   "id": 46706,
-   "title": "Pollution Alert at Bharatpur-12, Chitwan",
-   "wards": [
-    2231
-   ],
-   "affectedDemography": {
-    "maleCount": 515989,
-    "femaleCount": 557099,
-    "householdCount": 266392
-   },
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     84.438393,
-     27.672503
-    ]
-   },
-   "createdOn": "2026-12-24T18:09:04.435683+05:45",
-   "titleNe": "भरतपुर-१२, चितवनमा वातावरणीय प्रदुषण",
-   "source": "doe",
-   "description": "AQI value is greater than 150",
-   "verified": true,
-   "public": true,
-   "startedOn": "2026-12-24T17:42:00.010000+05:45",
-   "expireOn": null,
-   "polygon": null,
-   "referenceType": "pollution",
-   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Bharatpur\", \"identifier\": \"BHARATPUR_AQMS\", \"date_time\": \"2026-12-24T18:43:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 154.0, \"observation\": [{\"data\": {\"value\": 59.5, \"datetime\": \"2026-12-24T12:58:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1704, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 63.5, \"datetime\": \"2026-12-24T12:58:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1702, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 61.5999984741, \"datetime\": \"2026-12-24T12:58:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1703, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 9, \"name\": \"2020\", \"description\": \"AQMS Sites installed in 2020\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/84a255d5f1d4fae067fa349f31f12420\\\", \\\"http://pollution.gov.np:8000/images/e297aec7158dc5612cd741f49a465006\\\", \\\"http://pollution.gov.np:8000/images/b5e6f2ccec9625052d861fbb5af09a9d\\\"]\", \"point\": \"SRID=4326;POINT (84.438393 27.672503)\", \"elevation\": 213.0, \"description\": \"Air quality index at Bharatpur is 154. An alert is created for pollution in Bharatpur\", \"ward\": 2231, \"municipality\": 35001, \"district\": 35, \"province\": 3, \"station\": 3}}",
-   "referenceId": 70,
    "region": null,
    "regionId": null,
    "createdBy": null,
@@ -770,7 +706,7 @@
    "expireOn": null,
    "polygon": null,
    "referenceType": "pollution",
-   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Janakpur\", \"identifier\": \"JANAKPUR_AQMS\", \"date_time\": \"2026-12-24T18:44:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 197.0, \"observation\": [{\"data\": {\"value\": 137.100006104, \"datetime\": \"2026-12-24T12:59:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1650, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 155.399993896, \"datetime\": \"2026-12-24T12:59:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1649, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 144.100006104, \"datetime\": \"2026-12-24T12:59:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1648, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 9, \"name\": \"2020\", \"description\": \"AQMS Sites installed in 2020\"}, {\"id\": 17, \"name\": \"LiFePo4\", \"description\": \"Stations with new Lifepo4 setup\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/1ef3a8fd3a35cd46808bb85b02371b38\\\", \\\"http://pollution.gov.np:8000/images/6d2b69ff0d15948da36e4c21c63869c4\\\", \\\"http://pollution.gov.np:8000/images/c478e3289b3a60130fb654d30c13a7eb\\\", \\\"http://pollution.gov.np:8000/images/1a810ecf447c6e71bbd211133db0ffb0\\\", \\\"http://pollution.gov.np:8000/images/eb4fd1cb799619ae5e2c219e91124fac\\\"]\", \"point\": \"SRID=4326;POINT (85.92854 26.739805)\", \"elevation\": 76.0, \"description\": \"Air quality index at Janakpur is 197. An alert is created for pollution in Janakpur\", \"ward\": 6470, \"municipality\": 17010, \"district\": 17, \"province\": 2, \"station\": 6}}",
+   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Janakpur\", \"identifier\": \"JANAKPUR_AQMS\", \"date_time\": \"2026-12-25T00:44:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 176.0, \"observation\": [{\"data\": {\"value\": 101, \"datetime\": \"2026-12-24T18:59:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1650, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 106.300003052, \"datetime\": \"2026-12-24T18:59:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1649, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 104, \"datetime\": \"2026-12-24T18:59:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1648, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 9, \"name\": \"2020\", \"description\": \"AQMS Sites installed in 2020\"}, {\"id\": 17, \"name\": \"LiFePo4\", \"description\": \"Stations with new Lifepo4 setup\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/1ef3a8fd3a35cd46808bb85b02371b38\\\", \\\"http://pollution.gov.np:8000/images/6d2b69ff0d15948da36e4c21c63869c4\\\", \\\"http://pollution.gov.np:8000/images/c478e3289b3a60130fb654d30c13a7eb\\\", \\\"http://pollution.gov.np:8000/images/1a810ecf447c6e71bbd211133db0ffb0\\\", \\\"http://pollution.gov.np:8000/images/eb4fd1cb799619ae5e2c219e91124fac\\\"]\", \"point\": \"SRID=4326;POINT (85.92854 26.739805)\", \"elevation\": 76.0, \"description\": \"Air quality index at Janakpur is 176. An alert is created for pollution in Janakpur\", \"ward\": 6470, \"municipality\": 17010, \"district\": 17, \"province\": 2, \"station\": 6}}",
    "referenceId": 68,
    "region": null,
    "regionId": null,
@@ -807,7 +743,7 @@
    "expireOn": null,
    "polygon": null,
    "referenceType": "pollution",
-   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Damak\", \"identifier\": \"Damak,Jhapa\", \"date_time\": \"2026-12-24T18:45:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 194.0, \"observation\": [{\"data\": {\"value\": 130.600006104, \"datetime\": \"2026-12-24T13:00:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1546, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 118.300003052, \"datetime\": \"2026-12-24T12:50:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1545, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 138.300003052, \"datetime\": \"2026-12-24T13:00:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1547, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 10, \"name\": \"2019\", \"description\": \"Stations installed in 2019\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/63f3e7b4d8d92281a8a7f12260753005\\\", \\\"http://pollution.gov.np:8000/images/19be0ace21ba9f0e990c12a5cadef446\\\"]\", \"point\": \"SRID=4326;POINT (87.703262 26.669363)\", \"elevation\": 136.0, \"description\": \"Air quality index at Damak is 194. An alert is created for pollution in Damak\", \"ward\": 6291, \"municipality\": 4006, \"district\": 4, \"province\": 1, \"station\": 16}}",
+   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Damak\", \"identifier\": \"Damak,Jhapa\", \"date_time\": \"2026-12-25T00:45:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 158.0, \"observation\": [{\"data\": {\"value\": 68.5999984741, \"datetime\": \"2026-12-24T19:00:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1546, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 68.6999969482, \"datetime\": \"2026-12-24T19:00:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1545, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 68.6999969482, \"datetime\": \"2026-12-24T19:00:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1547, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 10, \"name\": \"2019\", \"description\": \"Stations installed in 2019\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/63f3e7b4d8d92281a8a7f12260753005\\\", \\\"http://pollution.gov.np:8000/images/19be0ace21ba9f0e990c12a5cadef446\\\"]\", \"point\": \"SRID=4326;POINT (87.703262 26.669363)\", \"elevation\": 136.0, \"description\": \"Air quality index at Damak is 158. An alert is created for pollution in Damak\", \"ward\": 6291, \"municipality\": 4006, \"district\": 4, \"province\": 1, \"station\": 16}}",
    "referenceId": 58,
    "region": null,
    "regionId": null,
@@ -844,7 +780,7 @@
    "expireOn": null,
    "polygon": null,
    "referenceType": "pollution",
-   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Dhangadhi\", \"identifier\": \"DHANGADHI_AQMS\", \"date_time\": \"2026-12-24T18:41:00.010+05:45\", \"aqi_color\": \"#9E0095\", \"aqi\": 207.0, \"observation\": [{\"data\": {\"value\": 143, \"datetime\": \"2026-12-24T12:56:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1731, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 194.100006104, \"datetime\": \"2026-12-24T12:56:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1729, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 156.699996948, \"datetime\": \"2026-12-24T12:56:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1730, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 9, \"name\": \"2020\", \"description\": \"AQMS Sites installed in 2020\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/37512af9edefedd431984c84c11aaaf2\\\", \\\"http://pollution.gov.np:8000/images/ee8b602ab1b33402708aea9906a75707\\\", \\\"http://pollution.gov.np:8000/images/8cf438eddf85cf5659aa911748232bd0\\\"]\", \"point\": \"SRID=4326;POINT (80.5945 28.704133)\", \"elevation\": 178.0, \"description\": \"Air quality index at Dhangadhi is 207. An alert is created for pollution in Dhangadhi\", \"ward\": 5302, \"municipality\": 71004, \"district\": 67, \"province\": 7, \"station\": 15}}",
+   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Dhangadhi\", \"identifier\": \"DHANGADHI_AQMS\", \"date_time\": \"2026-12-25T00:41:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 186.0, \"observation\": [{\"data\": {\"value\": 117.699996948, \"datetime\": \"2026-12-24T18:56:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1731, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 126.599998474, \"datetime\": \"2026-12-24T18:56:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1729, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 123.199996948, \"datetime\": \"2026-12-24T18:56:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 1730, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 9, \"name\": \"2020\", \"description\": \"AQMS Sites installed in 2020\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/37512af9edefedd431984c84c11aaaf2\\\", \\\"http://pollution.gov.np:8000/images/ee8b602ab1b33402708aea9906a75707\\\", \\\"http://pollution.gov.np:8000/images/8cf438eddf85cf5659aa911748232bd0\\\"]\", \"point\": \"SRID=4326;POINT (80.5945 28.704133)\", \"elevation\": 178.0, \"description\": \"Air quality index at Dhangadhi is 186. An alert is created for pollution in Dhangadhi\", \"ward\": 5302, \"municipality\": 71004, \"district\": 67, \"province\": 7, \"station\": 15}}",
    "referenceId": 71,
    "region": null,
    "regionId": null,
@@ -4955,18 +4891,55 @@
    "updatedBy": null,
    "hazard": 11,
    "event": null
+  },
+  {
+   "id": 46134,
+   "title": "Flood warning at Aarughat-9, Gorkha",
+   "wards": [
+    3429
+   ],
+   "affectedDemography": {
+    "maleCount": 173379,
+    "femaleCount": 207714,
+    "householdCount": 98193
+   },
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.816,
+     28.046
+    ]
+   },
+   "createdOn": "2026-09-27T06:15:06.054998+05:45",
+   "titleNe": "आरूघाट-९, गोरखामा बाढी",
+   "source": "dhm",
+   "description": "Basin:Narayani\nElevation:None\nWarning level:4.5\nWater level:4.51259994507",
+   "verified": true,
+   "public": true,
+   "startedOn": "2026-09-27T04:30:00+05:45",
+   "expireOn": "2026-09-27T06:25:03.942321+05:45",
+   "polygon": null,
+   "referenceType": "river",
+   "referenceData": "{\"model\": \"realtime.river\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Budhi Gandaki at Aarughat\", \"basin\": \"Narayani\", \"point\": \"SRID=4326;POINT (84.816 28.046)\", \"water_level\": 4.51259994507, \"image\": \"http://daq.hydrology.gov.np/images/a5d962039af199e304760d743ab51419\", \"danger_level\": 5.0, \"warning_level\": 4.5, \"water_level_on\": \"2026-09-26T22:45:00Z\", \"status\": \"ABOVE WARNING LEVEL\", \"elevation\": null, \"steady\": \"RISING\", \"description\": \"Station under PPCR\", \"station_series_id\": 3572, \"data_source\": \"hydrology.gov.np\", \"data_source_id\": null, \"ward\": 3429, \"municipality\": 36001, \"district\": 44, \"province\": 4, \"station\": 100}}",
+   "referenceId": 234,
+   "region": null,
+   "regionId": null,
+   "createdBy": null,
+   "updatedBy": null,
+   "hazard": 11,
+   "event": null
   }
  ],
  "health": [
   {
    "source": "रातोपाटी",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "source": "अनलाइनखबर",
    "ok": true,
-   "count": 3
+   "count": 1
   },
   {
    "source": "नागरिक",
