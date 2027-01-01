@@ -1,32 +1,95 @@
 {
- "generatedAt": "2027-01-01T02:44:50.938Z",
+ "generatedAt": "2027-01-01T10:16:03.576Z",
  "news": [
   {
    "source": "रातोपाटी",
    "sourceId": "ratopati",
    "site": "https://www.ratopati.com",
-   "title": "विपद् प्रभावितको आवास पुनर्निर्माण अनुदान कार्यविधि स्वीकृत",
-   "link": "https://www.ratopati.com/story/615541/housing-reconstruction-grant-procedure-for-disaster-affected-people-approved",
-   "date": "Fri, 01 Jan 2027 01:03:42 +0000",
-   "ts": 1798765422000
+   "title": "विपद् व्यवस्थापनलाई प्रभावकारी बनाउन समग्र पुनर्संरचना आवश्यक : सांसद रेग्मी",
+   "link": "https://www.ratopati.com/story/615674/overall-restructuring-necessary-to-make-disaster-management-effective-mp-regmi",
+   "date": "Fri, 01 Jan 2027 10:14:46 +0000",
+   "ts": 1798798486000
+  },
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "विपद् व्यवस्थापनमा तीनै तहका सरकारबिच समन्वय अभाव र जनप्रतिनिधिको भूमिका अस्पष्ट : सांसद श्रेष्ठ",
+   "link": "https://www.ratopati.com/story/615668/lack-of-coordination-between-all-three-levels-of-government-and-unclear-role-of-public-representatives-in-disaster-management-mp-shrestha",
+   "date": "Fri, 01 Jan 2027 10:05:27 +0000",
+   "ts": 1798797927000
+  },
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "विपद्को कामका लागि प्रधानमन्त्रीकै मुख ताक्नुपर्ने अवस्था आउन हुँदैन : कँडेल",
+   "link": "https://www.ratopati.com/story/615666/we-should-not-have-to-rely-on-the-prime-minister-for-disaster-relief-work-kandel",
+   "date": "Fri, 01 Jan 2027 10:01:04 +0000",
+   "ts": 1798797664000
+  },
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "प्रधानमन्त्रीकै नेतृत्वमा अधिकारसम्पन्न विपद् प्राधिकरण बनाउनुपर्छ : सांसद खरेल",
+   "link": "https://www.ratopati.com/story/615663/a-fully-empowered-disaster-authority-should-be-formed-under-the-leadership-of-the-prime-minister-mp-kharel",
+   "date": "Fri, 01 Jan 2027 09:58:28 +0000",
+   "ts": 1798797508000
+  },
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "विपद् व्यवस्थापनका लागि विद्यमान सरकारी संरचनाको क्षमता अपर्याप्त देखिए : सांसद लामिछाने",
+   "link": "https://www.ratopati.com/story/615661/the-capacity-of-the-existing-government-structure-for-disaster-management-appears-to-be-insufficient-mp-lamichhane",
+   "date": "Fri, 01 Jan 2027 09:55:42 +0000",
+   "ts": 1798797342000
+  },
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "गृह मन्त्रालयको हस्तक्षेपले विपद् प्राधिकरण ‘अनाथ र पंगु’ भयाे : विपद् विज्ञ तुलाधर",
+   "link": "https://www.ratopati.com/story/615651/home-ministrys-intervention-has-left-the-disaster-authority-orphaned-and-paralyzed-disaster-expert-tuladhar",
+   "date": "Fri, 01 Jan 2027 09:36:13 +0000",
+   "ts": 1798796173000
+  },
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "विपद् प्राधिकरणलाई मन्त्री वा राज्यमन्त्री सरहको नेतृत्व दिन सांसद खरेलको माग",
+   "link": "https://www.ratopati.com/story/615647/mp-kharel-demands-that-the-disaster-authority-be-given-leadership-similar-to-a-minister-or-minister-of-state",
+   "date": "Fri, 01 Jan 2027 09:19:10 +0000",
+   "ts": 1798795150000
+  },
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "भोटेकोशी बाढी प्रभावित बालबालिकाको भविष्य सुनिश्चित गर्न पाँच वर्षे सम्झौता",
+   "link": "https://www.ratopati.com/story/615646/five-year-agreement-to-ensure-the-future-of-children-affected-by-the-bhotekoshi-flood",
+   "date": "Fri, 01 Jan 2027 09:11:43 +0000",
+   "ts": 1798794703000
+  },
+  {
+   "source": "रातोपाटी",
+   "sourceId": "ratopati",
+   "site": "https://www.ratopati.com",
+   "title": "इन्डोनेसियामा बाढी : चार जनाको मृत्यु, १४ जना बेपत्ता",
+   "link": "https://www.ratopati.com/story/615644/floods-in-indonesia-four-dead-14-missing",
+   "date": "Fri, 01 Jan 2027 09:05:05 +0000",
+   "ts": 1798794305000
   },
   {
    "source": "अनलाइनखबर",
    "sourceId": "onlinekhabar",
    "site": "https://www.onlinekhabar.com",
-   "title": "भोटेकोशी बाढी : त्रिशूली अस्पताललाई ५७ लाख बराबरको उपकरण सहयोग",
-   "link": "https://www.onlinekhabar.com/2026/12/2088563/bhotekoshi-flood-equipment-worth-rs-5-7-million-donated-to-trishuli-hospital",
-   "date": "Thu, 31 Dec 2026 15:05:23 +0000",
-   "ts": 1798729523000
-  },
-  {
-   "source": "अनलाइनखबर",
-   "sourceId": "onlinekhabar",
-   "site": "https://www.onlinekhabar.com",
-   "title": "नेपाल रेडक्रस १० दिनदेखि नेतृत्वविहीन, बाढी पीडितका लागि परिचालित कार्यक्रम प्रभावित",
-   "link": "https://www.onlinekhabar.com/2026/12/2088431/nepal-red-cross-has-been-leaderless-for-10-days-affecting-programs-for-flood-victims",
-   "date": "Thu, 31 Dec 2026 12:46:38 +0000",
-   "ts": 1798721198000
+   "title": "विपद् प्रभावित क्षेत्रको पुनर्निर्माणका लागि लगानी सम्मेलनको तयारीमा सरकार",
+   "link": "https://www.onlinekhabar.com/2027/01/2088806/government-preparing-for-investment-summit-for-reconstruction-of-disaster-affected-areas",
+   "date": "Fri, 01 Jan 2027 07:54:19 +0000",
+   "ts": 1798790059000
   },
   {
    "source": "The Kathmandu Post",
@@ -116,44 +179,6 @@
    "updatedBy": null
   },
   {
-   "id": 97031,
-   "title": "Landslide at Konjyosom Rural Municipality-4",
-   "wards": [
-    2010
-   ],
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     85.33968,
-     27.54796
-    ]
-   },
-   "createdOn": "2026-12-14T10:17:04.121077+05:45",
-   "modifiedOn": "2026-12-14T10:17:04.121085+05:45",
-   "titleNe": "बाग्मती, ललितपुर, कोन्ज्योसोम-४ मा पहिरो",
-   "description": null,
-   "cause": null,
-   "verified": true,
-   "verificationMessage": null,
-   "approved": true,
-   "polygon": null,
-   "incidentOn": "2026-12-13T00:00:00+05:45",
-   "reportedOn": "2026-12-14T10:01:19+05:45",
-   "streetAddress": "",
-   "detail": null,
-   "needFollowup": false,
-   "region": null,
-   "regionId": null,
-   "dataSourceId": 93082,
-   "dataSource": "drr_api",
-   "source": "other",
-   "event": null,
-   "hazard": 17,
-   "loss": 492492,
-   "createdBy": null,
-   "updatedBy": null
-  },
-  {
    "id": 97028,
    "title": "Flood at Alital Rural Municipality-3",
    "wards": [
@@ -188,6 +213,44 @@
    "event": null,
    "hazard": 11,
    "loss": 492489,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 97031,
+   "title": "Landslide at Konjyosom Rural Municipality-4",
+   "wards": [
+    2010
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.33968,
+     27.54796
+    ]
+   },
+   "createdOn": "2026-12-14T10:17:04.121077+05:45",
+   "modifiedOn": "2026-12-14T10:17:04.121085+05:45",
+   "titleNe": "बाग्मती, ललितपुर, कोन्ज्योसोम-४ मा पहिरो",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2026-12-13T00:00:00+05:45",
+   "reportedOn": "2026-12-14T10:01:19+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 93082,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 17,
+   "loss": 492492,
    "createdBy": null,
    "updatedBy": null
   },
@@ -232,9 +295,40 @@
  ],
  "rivers": [
   {
-   "id": 27089130,
-   "createdOn": "2027-01-01T08:05:09.752935+05:45",
-   "modifiedOn": "2027-01-01T08:05:09.752937+05:45",
+   "id": 27091809,
+   "createdOn": "2027-01-01T15:45:09.240134+05:45",
+   "modifiedOn": "2027-01-01T15:45:09.240136+05:45",
+   "title": "Trishuli at Galchi",
+   "basin": "Narayani",
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.00305,
+     27.802328
+    ]
+   },
+   "waterLevel": 358.093414307,
+   "image": "http://daq.hydrology.gov.np/images/96917ebb6f5c49a5673ea38a1b4fa8e0",
+   "dangerLevel": null,
+   "warningLevel": 367,
+   "waterLevelOn": "2027-01-01T15:40:00+05:45",
+   "status": "BELOW WARNING LEVEL",
+   "elevation": 378,
+   "steady": "STEADY",
+   "description": "RLS from RTS",
+   "stationSeriesId": 36628,
+   "dataSource": "hydrology.gov.np",
+   "dataSourceId": null,
+   "ward": 3089,
+   "municipality": 30004,
+   "district": 26,
+   "province": 3,
+   "station": 281
+  },
+  {
+   "id": 27091808,
+   "createdOn": "2027-01-01T15:45:09.240096+05:45",
+   "modifiedOn": "2027-01-01T15:45:09.240098+05:45",
    "title": "Trishuli River at Kali Khola",
    "basin": "Narayani",
    "point": {
@@ -244,11 +338,11 @@
      27.833
     ]
    },
-   "waterLevel": 1.70899963379,
+   "waterLevel": 1.84999847412,
    "image": "http://daq.hydrology.gov.np/images/364ef9a4cae0f2a57b48d88b42f579ff",
    "dangerLevel": 12.1,
    "warningLevel": 10.8,
-   "waterLevelOn": "2027-01-01T07:40:00+05:45",
+   "waterLevelOn": "2027-01-01T15:40:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 250,
    "steady": "STEADY",
@@ -263,9 +357,9 @@
    "station": 67
   },
   {
-   "id": 27089123,
-   "createdOn": "2027-01-01T08:05:09.752643+05:45",
-   "modifiedOn": "2027-01-01T08:05:09.752645+05:45",
+   "id": 27091801,
+   "createdOn": "2027-01-01T15:45:09.239824+05:45",
+   "modifiedOn": "2027-01-01T15:45:09.239826+05:45",
    "title": "Tadi at Belkot",
    "basin": "Narayani",
    "point": {
@@ -275,11 +369,11 @@
      27.860094
     ]
    },
-   "waterLevel": 1.28199958801,
+   "waterLevel": 1.27799987793,
    "image": "http://daq.hydrology.gov.np/images/325da877378a7511354dba39e151ea7c",
    "dangerLevel": 5.5,
    "warningLevel": 4.5,
-   "waterLevelOn": "2027-01-01T07:40:00+05:45",
+   "waterLevelOn": "2027-01-01T15:40:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
@@ -294,40 +388,9 @@
    "station": 135
   },
   {
-   "id": 27089122,
-   "createdOn": "2027-01-01T08:05:09.752598+05:45",
-   "modifiedOn": "2027-01-01T08:05:09.752601+05:45",
-   "title": "Tadi Khola at Rautar",
-   "basin": "Narayani",
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     85.311554,
-     27.918694
-    ]
-   },
-   "waterLevel": 0.0247001647949,
-   "image": "http://daq.hydrology.gov.np/images/a9820e8ec9d96bd220e9caa29e9f9d74",
-   "dangerLevel": null,
-   "warningLevel": 3.5,
-   "waterLevelOn": "2027-01-01T07:40:00+05:45",
-   "status": "BELOW WARNING LEVEL",
-   "elevation": null,
-   "steady": "STEADY",
-   "description": "Hydrological station with CDCP",
-   "stationSeriesId": 19587,
-   "dataSource": "hydrology.gov.np",
-   "dataSourceId": null,
-   "ward": 3664,
-   "municipality": 28011,
-   "district": 25,
-   "province": 3,
-   "station": 65
-  },
-  {
-   "id": 27089094,
-   "createdOn": "2027-01-01T08:05:09.751379+05:45",
-   "modifiedOn": "2027-01-01T08:05:09.751381+05:45",
+   "id": 27091721,
+   "createdOn": "2027-01-01T15:35:08.966427+05:45",
+   "modifiedOn": "2027-01-01T15:35:08.966429+05:45",
    "title": "Narayani at Devghat",
    "basin": "Narayani",
    "point": {
@@ -337,11 +400,11 @@
      27.71
     ]
    },
-   "waterLevel": 2.71700000763,
+   "waterLevel": 3.05599975586,
    "image": "http://daq.hydrology.gov.np/images/82f9703dad054cae6100809681272696",
    "dangerLevel": 9,
    "warningLevel": 7.3,
-   "waterLevelOn": "2027-01-01T07:20:00+05:45",
+   "waterLevelOn": "2027-01-01T15:00:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": null,
    "steady": "STEADY",
@@ -356,9 +419,9 @@
    "station": 25
   },
   {
-   "id": 27089082,
-   "createdOn": "2027-01-01T08:05:09.750879+05:45",
-   "modifiedOn": "2027-01-01T08:05:09.750881+05:45",
+   "id": 27091710,
+   "createdOn": "2027-01-01T15:35:08.965980+05:45",
+   "modifiedOn": "2027-01-01T15:35:08.965982+05:45",
    "title": "Manahari Khola at Manahari",
    "basin": "Narayani",
    "point": {
@@ -368,11 +431,11 @@
      27.548673
     ]
    },
-   "waterLevel": 0.686999320984,
+   "waterLevel": 0.681999206543,
    "image": "http://daq.hydrology.gov.np/images/dda94e5a1fe05535b24b7907976c7efe",
    "dangerLevel": null,
    "warningLevel": 4.3,
-   "waterLevelOn": "2027-01-01T07:40:00+05:45",
+   "waterLevelOn": "2027-01-01T15:20:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 305,
    "steady": "STEADY",
@@ -387,9 +450,9 @@
    "station": 116
   },
   {
-   "id": 27089074,
-   "createdOn": "2027-01-01T08:05:09.750551+05:45",
-   "modifiedOn": "2027-01-01T08:05:09.750553+05:45",
+   "id": 27091703,
+   "createdOn": "2027-01-01T15:35:08.965696+05:45",
+   "modifiedOn": "2027-01-01T15:35:08.965698+05:45",
    "title": "Lothar Khola at Lothar",
    "basin": "Narayani",
    "point": {
@@ -403,7 +466,7 @@
    "image": "http://daq.hydrology.gov.np/images/93f6c4e346f0c03f64410c51ac9f71a0",
    "dangerLevel": 7,
    "warningLevel": 6.5,
-   "waterLevelOn": "2027-01-01T07:30:00+05:45",
+   "waterLevelOn": "2027-01-01T15:10:00+05:45",
    "status": "BELOW WARNING LEVEL",
    "elevation": 207,
    "steady": "STEADY",
@@ -486,43 +549,6 @@
    "referenceType": "pollution",
    "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Bhaktapur \", \"identifier\": \"Birendra School, KTM\", \"date_time\": \"2027-01-01T05:44:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 152.0, \"observation\": [{\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": 502, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 86.1999969482, \"datetime\": \"2026-12-31T23:59:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 501, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 57.4000015259, \"datetime\": \"2026-12-31T23:59:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 503, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}, {\"id\": 12, \"name\": \"2017\", \"description\": \"Stations installed in 2017\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/652c3011eaabd797a90995be4461a3b2\\\"]\", \"point\": \"SRID=4326;POINT (85.417528 27.673762)\", \"elevation\": 1327.0, \"description\": \"Air quality index at Bhaktapur  is 152. An alert is created for pollution in Bhaktapur \", \"ward\": 2411, \"municipality\": 26001, \"district\": 29, \"province\": 3, \"station\": 10}}",
    "referenceId": 14,
-   "region": null,
-   "regionId": null,
-   "createdBy": null,
-   "updatedBy": null,
-   "hazard": 37,
-   "event": null
-  },
-  {
-   "id": 46883,
-   "title": "Pollution Alert at Ratnanagar-6, Chitwan",
-   "wards": [
-    2223
-   ],
-   "affectedDemography": {
-    "maleCount": 493801,
-    "femaleCount": 533861,
-    "householdCount": 254199
-   },
-   "point": {
-    "type": "Point",
-    "coordinates": [
-     84.498578,
-     27.573483
-    ]
-   },
-   "createdOn": "2027-01-01T02:09:04.804939+05:45",
-   "titleNe": "रत्ननगर-६, चितवनमा वातावरणीय प्रदुषण",
-   "source": "doe",
-   "description": "AQI value is greater than 150",
-   "verified": true,
-   "public": true,
-   "startedOn": "2026-12-31T04:44:00.010000+05:45",
-   "expireOn": null,
-   "polygon": null,
-   "referenceType": "pollution",
-   "referenceData": "{\"model\": \"realtime.pollution\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Sauraha\", \"identifier\": \"CHT\", \"date_time\": \"2026-12-31T04:44:00.010+05:45\", \"aqi_color\": \"#FF0000\", \"aqi\": 155.0, \"observation\": [{\"data\": {\"value\": 56.9000015259, \"datetime\": \"2026-12-30T22:59:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 192, \"series_name\": \"PM1 Instantenous\", \"parameter_code\": \"PM1_I\", \"parameter_name\": \"PM1 Instantenous\"}, {\"data\": {\"value\": 72.7000045776, \"datetime\": \"2026-12-30T22:59:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 189, \"series_name\": \"PM10 Inst\", \"parameter_code\": \"PM10_I\", \"parameter_name\": \"PM10 Inst\"}, {\"data\": {\"value\": 64, \"datetime\": \"2026-12-30T22:59:00+00:00\"}, \"unit\": \"µg/m³\", \"series_id\": 195, \"series_name\": \"PM2.5 Inst\", \"parameter_code\": \"PM2.5_I\", \"parameter_name\": \"PM2.5 Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°C\", \"series_id\": null, \"series_name\": \"Air Temperature Inst\", \"parameter_code\": \"T\", \"parameter_name\": \"Air Temperature Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"µg/m³\", \"series_id\": null, \"series_name\": \"Total Suspended Particulate Inst\", \"parameter_code\": \"TSP_I\", \"parameter_name\": \"Total Suspended Particulate Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"%\", \"series_id\": null, \"series_name\": \"Relative Humidity Inst\", \"parameter_code\": \"RH_I\", \"parameter_name\": \"Relative Humidity Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"m/s\", \"series_id\": null, \"series_name\": \"Wind Speed Inst\", \"parameter_code\": \"WS_I\", \"parameter_name\": \"Wind Speed Inst\"}, {\"data\": {\"value\": null, \"datetime\": null}, \"unit\": \"°\", \"series_id\": null, \"series_name\": \"Wind direction Inst\", \"parameter_code\": \"WD_I\", \"parameter_name\": \"Wind direction Inst\"}], \"tags\": [{\"id\": 7, \"name\": \"AQMS\", \"description\": \"Air Quality Monitoring Station\"}], \"images\": \"[\\\"http://pollution.gov.np:8000/images/dc8ebe7bebb179464da05285b292eb34\\\"]\", \"point\": \"SRID=4326;POINT (84.498578 27.573483)\", \"elevation\": 195.0, \"description\": \"Air quality index at Sauraha is 155. An alert is created for pollution in Sauraha\", \"ward\": 2223, \"municipality\": 35007, \"district\": 35, \"province\": 3, \"station\": 2}}",
-   "referenceId": 7,
    "region": null,
    "regionId": null,
    "createdBy": null,
@@ -4854,18 +4880,55 @@
    "updatedBy": null,
    "hazard": 14,
    "event": null
+  },
+  {
+   "id": 46135,
+   "title": "Flood warning at Kailari-4, Kailali",
+   "wards": [
+    5329
+   ],
+   "affectedDemography": {
+    "maleCount": 352056,
+    "femaleCount": 373873,
+    "householdCount": 147308
+   },
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     80.749,
+     28.61
+    ]
+   },
+   "createdOn": "2026-09-27T06:15:06.755898+05:45",
+   "titleNe": "कैलारी-४, कैलालीमा बाढी",
+   "source": "dhm",
+   "description": "Basin:Mohana\nElevation:152\nWarning level:3.6\nWater level:4.01",
+   "verified": true,
+   "public": true,
+   "startedOn": "2026-09-27T04:40:00+05:45",
+   "expireOn": "2026-09-27T06:25:03.942321+05:45",
+   "polygon": null,
+   "referenceType": "river",
+   "referenceData": "{\"model\": \"realtime.river\", \"pk\": null, \"fields\": {\"created_on\": null, \"modified_on\": null, \"title\": \"Ghuruwa River at Kharetti\", \"basin\": \"Mohana\", \"point\": \"SRID=4326;POINT (80.749 28.61)\", \"water_level\": 4.01, \"image\": \"http://daq.hydrology.gov.np/images/d5a87c9a0f7edc89487d51af7d107fc2\", \"danger_level\": null, \"warning_level\": 3.6, \"water_level_on\": \"2026-09-26T22:55:00Z\", \"status\": \"ABOVE WARNING LEVEL\", \"elevation\": 152, \"steady\": \"RISING\", \"description\": \"Ghuruwa River Kharetti, Kailali\", \"station_series_id\": 25255, \"data_source\": \"hydrology.gov.np\", \"data_source_id\": null, \"ward\": 5329, \"municipality\": 71010, \"district\": 67, \"province\": 7, \"station\": 180}}",
+   "referenceId": 4633,
+   "region": null,
+   "regionId": null,
+   "createdBy": null,
+   "updatedBy": null,
+   "hazard": 11,
+   "event": null
   }
  ],
  "health": [
   {
    "source": "रातोपाटी",
    "ok": true,
-   "count": 1
+   "count": 9
   },
   {
    "source": "अनलाइनखबर",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "source": "नागरिक",
